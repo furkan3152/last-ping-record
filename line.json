@@ -1,0 +1,45 @@
+{
+ "best": null,
+ "burned": 1.0,
+ "nights": [],
+ "shares": {},
+ "updated_at": "2026-12-23T21:41:05Z",
+ "verdicts": {
+  "five-networks": {
+   "against": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "status": "base"
+  },
+  "past-winds": {
+   "against": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "status": "base"
+  },
+  "plain": {
+   "against": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "status": "base"
+  },
+  "starter": {
+   "against": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "status": "base"
+  },
+  "strong": {
+   "against": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "status": "base"
+  }
+ },
+ "window": []
+}
