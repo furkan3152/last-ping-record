@@ -28,7 +28,7 @@
   "since": null
  },
  "best": "currents-around-8",
- "burned": 0.49587087774451033,
+ "burned": 0.49456026588178825,
  "last_payment": {
   "at": "2026-12-23T06:30:00Z",
   "nights": [
@@ -64,8 +64,8 @@
   "rehearsal": true,
   "shares": {
    "currents-around-8": 0.29708358288719183,
-   "five-networks-6": 0.12617770227780564,
-   "past-winds-1": 0.08086783709049221
+   "five-networks-6": 0.1268308570236283,
+   "past-winds-1": 0.08152529420739164
   },
   "to": {
    "0": "owner",
@@ -74,9 +74,9 @@
    "8": "currents-around"
   },
   "weights": {
-   "0": 0.49587087774451033,
-   "1": 0.08086783709049221,
-   "6": 0.12617770227780564,
+   "0": 0.49456026588178825,
+   "1": 0.08152529420739164,
+   "6": 0.1268308570236283,
    "8": 0.29708358288719183
   }
  },
@@ -161,7 +161,7 @@
    "note": "",
    "ratio": 0.9628428668063473,
    "sha256": "ad21a8a3dda344129488025015eb01264d3426ef79b57280d745e287a8d37be4",
-   "share": 0.08086783709049221,
+   "share": 0.08152529420739164,
    "status": "champion",
    "url": "https://rehearsal.invalid/past-winds.onnx",
    "why": ""
@@ -301,7 +301,7 @@
    "note": "",
    "ratio": 0.965420293071637,
    "sha256": "4c1f372a09845ba7d33e26ca78ad39e6f620bc00a4e5b36be81587fd559774f1",
-   "share": 0.12617770227780564,
+   "share": 0.1268308570236283,
    "status": "champion",
    "url": "https://rehearsal.invalid/five-networks.onnx",
    "why": ""
@@ -860,6 +860,10 @@
    "world": false
   }
  ],
+ "reached": {
+  "less": 0.1686080935959653,
+  "night": "2026-12-18"
+ },
  "replay": true,
  "scores": {
   "2026-11-25": {
