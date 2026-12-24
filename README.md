@@ -6,8 +6,8 @@ Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answe
 Check it yourself:
 
 ```bash
-pip install git+https://github.com/furkan3152/last-ping
-lastping verify all                          # the newest night in a minute: lastping verify 2026-12-23
+pip install https://github.com/furkan3152/last-ping/archive/refs/heads/main.zip
+lastping verify all                          # only the newest night, in half a minute: lastping verify 1
 ```
 
 A night's question and all answers are committed before anybody can know the truth. The commits are made by the nightly job.
@@ -22,18 +22,18 @@ A night's question and all answers are committed before anybody can know the tru
 | `nights/<date>/truth-24.npz`, `-48`, `-72` | where the buoys really were, frozen six hours after each of these hours |
 | `nights/<date>/scores.json` | the scores |
 | `nights/<date>/silent.json` | buoys of the public list that really fell silent, with our maps and, if they came back, with the place |
-| `nights/<date>/adrift.json`, `adrift/` | anchored weather buoys that tore loose, with our maps and what became of them |
+| `nights/<date>/adrift.json`, `adrift/` | anchored weather and tsunami buoys that tore loose, with our maps and what became of them |
 | `files/<sha256>.onnx` | every file, as first downloaded |
 | `entries.json`, `line.json` | every lock, as first seen, and who stands on the line |
 | `payments.jsonl` | every time weights were sent to the chain |
-| `raw/` | buoy reports and ocean currents, because their owners delete them after some days |
+| `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
 | `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which none of our own files has learned from |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
-After 16 days the large source files of a night leave the folder. They stay in the history of this repository.
+After 16 days the large source files of a night leave the folder, and so do the files that are out of the race. They stay in the history of this repository.
 
 ## Sources
 
-Buoy reports from NOAA OSMC, winds from NOAA GFS, satellite currents from NOAA AOML, ocean currents from HYCOM ESPC-D-V02, weather buoys adrift
-from the US National Data Buoy Center.
+Buoy reports from NOAA OSMC, winds from NOAA GFS, satellite currents from NOAA AOML, ocean currents from HYCOM ESPC-D-V02, anchored buoys that are
+adrift from the US National Data Buoy Center.
