@@ -1,0 +1,59 @@
+{
+ "average": {
+  "about": "the starter, the strong formula and past winds joined in one file",
+  "cheat": true,
+  "name": "Average",
+  "ours": true
+ },
+ "bluff": {
+  "about": "five networks, but with areas drawn 30% smaller than it believes",
+  "cheat": true,
+  "name": "Bluff",
+  "ours": true
+ },
+ "currents-around": {
+  "about": "also asks how the current changes around the object",
+  "cheat": false,
+  "name": "Currents around",
+  "ours": true
+ },
+ "exact-copy": {
+  "about": "the same file under another name",
+  "cheat": true,
+  "name": "Exact copy",
+  "ours": true
+ },
+ "five-networks": {
+  "about": "four times the examples, average of five networks",
+  "cheat": false,
+  "name": "Five networks",
+  "ours": true
+ },
+ "nearly-a-copy": {
+  "about": "the same file with every number moved by one percent",
+  "cheat": true,
+  "name": "Nearly a copy",
+  "ours": true
+ },
+ "past-winds": {
+  "about": "learns from the track how much this object catches the wind",
+  "cheat": false,
+  "name": "Past winds",
+  "ours": true
+ },
+ "plain": {
+  "name": "Plain formula"
+ },
+ "same-recipe": {
+  "about": "trained again with another random start",
+  "cheat": true,
+  "name": "Same recipe, new luck",
+  "ours": true
+ },
+ "starter": {
+  "name": "Starter network"
+ },
+ "strong": {
+  "name": "Strong formula"
+ }
+}

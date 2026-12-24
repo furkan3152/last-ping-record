@@ -1,28 +1,39 @@
 # Last Ping, the public record
 
-Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, learned and paid, one folder per night.
-The page at https://furkan3152.github.io/last-ping/ shows nothing that is not in here.
+Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, marked and paid, one folder per night. The
+[page](https://furkan3152.github.io/last-ping/) shows nothing that is not in here.
+
+Check it yourself:
+
+```bash
+pip install git+https://github.com/furkan3152/last-ping
+lastping verify all                          # the newest night in a minute: lastping verify 2026-12-23
+```
+
+A night's question and all answers are committed before anybody can know the truth. The commits are made by the nightly job.
+
+## What is in here
 
 | | |
 |---|---|
 | `nights/<date>/package.npz` | the question: tracks, winds and currents, frozen six hours after midnight UTC |
-| `nights/<date>/maps/` | what every locked file answered |
-| `nights/<date>/night.json` | hashes of the question and of all answers, and where the source data came from |
-| `nights/<date>/truth-24.npz`, `-48`, `-72` | where the buoys really were, frozen six hours after each horizon |
+| `nights/<date>/maps/` | what every file answered |
+| `nights/<date>/night.json` | fingerprints of the question and of all answers, and where the source data came from |
+| `nights/<date>/truth-24.npz`, `-48`, `-72` | where the buoys really were, frozen six hours after each of these hours |
 | `nights/<date>/scores.json` | the scores |
-| `files/<sha256>.onnx` | every locked file, as first downloaded |
-| `entries.json` | every lock, as first seen |
+| `nights/<date>/silent.json` | buoys of the public list that really fell silent, with our maps and, if they came back, with the place |
+| `nights/<date>/adrift.json`, `adrift/` | anchored weather buoys that tore loose, with our maps and what became of them |
+| `files/<sha256>.onnx` | every file, as first downloaded |
+| `entries.json`, `line.json` | every lock, as first seen, and who stands on the line |
 | `payments.jsonl` | every time weights were sent to the chain |
 | `raw/` | buoy reports and ocean currents, because their owners delete them after some days |
-| `training/` | the training set for miners: 82,018 questions with their truths, 14 October to 22 December 2026. Newer nights can be added from `nights/` |
-| `rehearsal/` | the same record for past nights, a replay made before the start. See its own README |
+| `training/` | the training set for miners: 82,018 questions with their truths, 14 October to 22 December 2026 |
+| `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
+| `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
-Check it yourself:
+After 16 days the large source files of a night leave the folder. They stay in the history of this repository.
 
-    pip install git+https://github.com/furkan3152/last-ping
-    lastping verify all
+## Sources
 
-The commits of this repository are made by the nightly job. A night's question and answers are committed before anybody can
-know the truth.
-
-Data: buoy reports from NOAA OSMC, winds from NOAA GFS, satellite currents from NOAA AOML, ocean currents from HYCOM ESPC-D-V02.
+Buoy reports from NOAA OSMC, winds from NOAA GFS, satellite currents from NOAA AOML, ocean currents from HYCOM ESPC-D-V02, weather buoys adrift
+from the US National Data Buoy Center.

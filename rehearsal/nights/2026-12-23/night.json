@@ -1,0 +1,219 @@
+{
+ "answers": {
+  "average-5": "ebf22b8ed6981b75784cbd810faff36b38ad95174bc9d209a767618686b979b1",
+  "bluff-7": "fd74253412d64fd7ef39bcc70923b367eb005ff5cdc3374325b85cbead90483a",
+  "currents-around-8": "b2e17bb428c9f2147dd03bde5707b1727e6fe6265e33b2fd53eb75a5f12a1dba",
+  "exact-copy-2": "d170c0d2185276a2dd47ef5d657786d463389a70d124abb3bf0205cd9f203ac3",
+  "five-networks-6": "af359cd08f803c52c4ab51d1bedeacdffacb737005f06b7fdee31ab35ea4c53f",
+  "nearly-a-copy-3": "6d1235ac15a78400f75adbcf8a9bec797f6039efa2d9a8f4d8b129209201d7e2",
+  "past-winds-1": "d170c0d2185276a2dd47ef5d657786d463389a70d124abb3bf0205cd9f203ac3",
+  "plain": "ccfba55d3a0b78e05c32ea4fddedbabcfd845f1aec0a0d413f9cae779805e75a",
+  "same-recipe-4": "e91ef4b6aaf6483a3236533b0191f05d2f5011ab1df1fe0c24fa56d9891305c2",
+  "starter": "068e49b012e0740e373c36afa8c408576b6def01241064e5d61d5ad98f4249f6",
+  "strong": "250ac595edc7523b7364c623735d0878185957fc6b7c44bc890cb0a4b8e713a6"
+ },
+ "broken": {},
+ "built_at": "2026-12-23T06:30:00Z",
+ "cases": 1176,
+ "dropped": {
+  "frozen": 3,
+  "late": 38,
+  "stranded": 96,
+  "twin": 2
+ },
+ "files": {
+  "average-5": "4b7e3478ad32f09f76e404c457bf55c198c9db558724d86a5935dcbeae7b2979",
+  "bluff-7": "77047c1fa3e0750d3127ffb84241cab6d8ee2663c632f61fc00e73dc33ba8a7d",
+  "currents-around-8": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+  "exact-copy-2": "ad21a8a3dda344129488025015eb01264d3426ef79b57280d745e287a8d37be4",
+  "five-networks-6": "4c1f372a09845ba7d33e26ca78ad39e6f620bc00a4e5b36be81587fd559774f1",
+  "nearly-a-copy-3": "8f010942abf4d082de56b31b28cdf45dc6a4a8e53d89cc338311084dd67b2a10",
+  "past-winds-1": "ad21a8a3dda344129488025015eb01264d3426ef79b57280d745e287a8d37be4",
+  "plain": "0aa62219a91bbe878ebac8f49d8faf3b7747b6626a154a67448e98e525439530",
+  "same-recipe-4": "d6b80cc2fe97efbf63936b4a7f13c1b01abe87f4a9b0ca80af78715ed868f482",
+  "starter": "e2af0aff0ed748f40d8a3f5d04128764824e9fc948d8db5311fa6555dde23973",
+  "strong": "f5f80b47756826c7d23aaef321c21bf6dc7dfe68802f262cfc183f421818cfc4"
+ },
+ "fingerprint": "8d6cfdc025f1d9b63f3220757dc406ee996496a4de7705794033dfa1c6d754d6",
+ "night": "2026-12-23",
+ "on_chain": null,
+ "package": "a060717b8face20e4e5bc31ea4ed6a5ebe53d4e352d866b729934d21cc413a99",
+ "sources": [
+  [
+   "wind/2026-12-23/-120",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261217/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-114",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261217/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-108",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261217/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-102",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261217/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-96",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261218/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-90",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261218/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-84",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261218/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-78",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261218/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-72",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261219/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-66",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261219/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-60",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261219/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-54",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261219/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-48",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261220/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-42",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261220/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-36",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261220/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-30",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261220/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-24",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261221/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-18",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261221/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-12",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261221/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/-6",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261221/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+0",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+6",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+12",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+18",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+24",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f030",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+30",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f036",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+36",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f042",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+42",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f048",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+48",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f054",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+54",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f060",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+60",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f066",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+66",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f072",
+   ""
+  ],
+  [
+   "wind/2026-12-23/+72",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261222/18/atmos/gfs.t18z.pgrb2.0p25.f078",
+   ""
+  ],
+  [
+   "current/2026-12-23/-36",
+   "HYCOM ESPC-D-V02",
+   ""
+  ],
+  [
+   "satellite/2026-12-23",
+   "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.nc",
+   ""
+  ]
+ ],
+ "valid": true
+}
