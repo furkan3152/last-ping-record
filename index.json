@@ -289,9 +289,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T21:08:31Z",
+ "updated_at": "2026-12-24T23:04:21Z",
  "validators": {
-  "block": 8733523,
+  "block": 8734102,
   "rows": [
    {
     "copied_from": null,
