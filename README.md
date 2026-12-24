@@ -1,6 +1,6 @@
 # Last Ping, the public record
 
-Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, marked and paid, one folder per night. The
+Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, scored and paid, one folder per night. The
 [page](https://furkan3152.github.io/last-ping/) shows nothing that is not in here.
 
 Check it yourself:
@@ -24,9 +24,12 @@ A night's question and all answers are committed before anybody can know the tru
 | `nights/<date>/scores.json` | the scores |
 | `nights/<date>/silent.json` | buoys of the public list that really fell silent, with our maps and, if they came back, with the place |
 | `nights/<date>/adrift.json`, `adrift/` | anchored weather and tsunami buoys that tore loose, with our maps and what became of them |
+| `watch/<code>.geojson` | the newest map of one such buoy, for any map program. The address never changes |
+| `watch/feed.xml` | a feed: every new map of these buoys, and a day later how far off it was |
 | `files/<sha256>.onnx` | every file, as first downloaded |
 | `entries.json`, `line.json` | every lock, as first seen, and who stands on the line |
 | `payments.jsonl` | every time weights were sent to the chain |
+| `status.svg` | how many nights have been asked and finished, and whether one is missing |
 | `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
 | `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which none of our own files has learned from |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
