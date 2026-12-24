@@ -102,12 +102,11 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-24T21:07:50Z",
-  "block_hash": "0x9d82ff55ef6aefb17edc1fab81082c661c819b2f37eca992317e3575755d454e",
-  "extrinsic": "8733521-0006",
-  "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+  "at": "2026-12-24T23:04:26Z",
+  "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
   "nights": [],
-  "ok": true,
+  "note": "ChainError: Hotkey 5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik is not registered on netuid 775.",
+  "ok": false,
   "owner": 0,
   "shares": {},
   "to": {
@@ -289,9 +288,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T23:04:21Z",
+ "updated_at": "2026-12-24T23:05:02Z",
  "validators": {
-  "block": 8734102,
+  "block": 8734105,
   "rows": [
    {
     "copied_from": null,
