@@ -1113,6 +1113,19 @@
   "file": "five-networks",
   "last": 1798030800,
   "lat": 8.7656,
+  "later": {
+   "24": {
+    "after": 24.0,
+    "inside": true,
+    "kept": 18.5,
+    "miss": 8.1,
+    "stayed": 23.6,
+    "xy": [
+     -21.5,
+     -9.7
+    ]
+   }
+  },
   "lon": -104.027,
   "maps": [
    [

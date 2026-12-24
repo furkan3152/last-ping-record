@@ -3,11 +3,11 @@
   "asked": 12,
   "marks": {
    "24": {
-    "inside": 1,
-    "kept": 20.2,
-    "miss": 13.0,
-    "n": 1,
-    "stayed": 10.7
+    "inside": 3,
+    "kept": 18.5,
+    "miss": 9.3,
+    "n": 3,
+    "stayed": 23.6
    },
    "48": {
     "inside": 0,
@@ -39,7 +39,7 @@
     "code": "41044",
     "far": 15,
     "i": null,
-    "last": 1798128000,
+    "last": 1798135200,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-24",
     "since": "2026-12-18",
@@ -49,7 +49,7 @@
     "code": "41y10",
     "far": 3476,
     "i": 1,
-    "last": 1798128000,
+    "last": 1798135200,
     "name": "Adrift hull from 41010",
     "night": "2026-12-24",
     "since": "2025-07-06",
@@ -57,9 +57,9 @@
    },
    {
     "code": "42057",
-    "far": 179,
+    "far": 181,
     "i": 2,
-    "last": 1798128000,
+    "last": 1798135200,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-24",
     "since": "2026-12-12",
@@ -77,9 +77,9 @@
    },
    {
     "code": "43413",
-    "far": 501,
+    "far": 525,
     "i": 4,
-    "last": 1798030800,
+    "last": 1798117200,
     "name": "360 sea miles South of Acapulco, MX",
     "night": "2026-12-24",
     "since": "2026-11-03",
@@ -89,7 +89,7 @@
     "code": "44027",
     "far": 32,
     "i": 5,
-    "last": 1798128000,
+    "last": 1798135200,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-24",
     "since": "2026-12-16",
@@ -267,6 +267,6 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T16:16:23Z",
+ "updated_at": "2026-12-24T18:50:56Z",
  "window": []
 }
