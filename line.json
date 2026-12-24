@@ -4,7 +4,7 @@
  "nights": [],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-24T18:57:24Z",
+ "updated_at": "2026-12-24T21:07:33Z",
  "verdicts": {
   "five-networks": {
    "against": null,
@@ -12,6 +12,7 @@
    "days": [],
    "note": "",
    "ratio": null,
+   "silent": null,
    "status": "base"
   },
   "past-winds": {
@@ -20,6 +21,7 @@
    "days": [],
    "note": "",
    "ratio": null,
+   "silent": null,
    "status": "base"
   },
   "plain": {
@@ -28,6 +30,7 @@
    "days": [],
    "note": "",
    "ratio": null,
+   "silent": null,
    "status": "base"
   },
   "starter": {
@@ -36,6 +39,7 @@
    "days": [],
    "note": "",
    "ratio": null,
+   "silent": null,
    "status": "base"
   },
   "strong": {
@@ -44,6 +48,7 @@
    "days": [],
    "note": "",
    "ratio": null,
+   "silent": null,
    "status": "base"
   }
  },

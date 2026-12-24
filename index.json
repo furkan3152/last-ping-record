@@ -39,7 +39,7 @@
     "code": "41044",
     "far": 15,
     "i": null,
-    "last": 1798135200,
+    "last": 1798142400,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-24",
     "since": "2026-12-18",
@@ -49,7 +49,7 @@
     "code": "41y10",
     "far": 3476,
     "i": 1,
-    "last": 1798135200,
+    "last": 1798142400,
     "name": "Adrift hull from 41010",
     "night": "2026-12-24",
     "since": "2025-07-06",
@@ -57,9 +57,9 @@
    },
    {
     "code": "42057",
-    "far": 181,
+    "far": 183,
     "i": 2,
-    "last": 1798135200,
+    "last": 1798142400,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-24",
     "since": "2026-12-12",
@@ -87,16 +87,17 @@
    },
    {
     "code": "44027",
-    "far": 32,
+    "far": 34,
     "i": 5,
-    "last": 1798135200,
+    "last": 1798142400,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-24",
     "since": "2026-12-16",
     "why": null
    }
   ],
-  "since": "2026-12-23"
+  "since": "2026-12-23",
+  "watch": true
  },
  "best": null,
  "burned": 1.0,
@@ -288,6 +289,22 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T18:58:39Z",
+ "updated_at": "2026-12-24T21:07:44Z",
+ "validators": {
+  "block": 8733519,
+  "rows": [
+   {
+    "copied_from": null,
+    "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+    "label": {},
+    "night": "2026-12-24",
+    "stake": 1.0,
+    "trust": 1.0,
+    "uid": 0,
+    "voted_at": "2026-12-24T18:58:12Z",
+    "work": "this record"
+   }
+  ]
+ },
  "window": []
 }
