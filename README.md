@@ -27,7 +27,7 @@ A night's question and all answers are committed before anybody can know the tru
 | `entries.json`, `line.json` | every lock, as first seen, and who stands on the line |
 | `payments.jsonl` | every time weights were sent to the chain |
 | `raw/` | buoy reports and ocean currents, because their owners delete them after some days |
-| `training/` | the training set for miners: 82,018 questions with their truths, 14 October to 22 December 2026 |
+| `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which none of our own files has learned from |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
