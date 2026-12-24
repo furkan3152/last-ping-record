@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="501" height="20" role="img">
+ <title>Last Ping: the rehearsal on past nights starts with 25 November 2026. By the night of 23 December 2026: 29 nights asked, 26 finished, none missing. A night is finished when the buoys have marked it, after three days.</title>
+ <rect width="177" height="20" fill="#14242e"/>
+ <rect x="177" width="324" height="20" fill="#2b6a99"/>
+ <g fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+  <text x="7" y="14" textLength="163">rehearsal from 25 Nov 2026</text>
+  <text x="184" y="14" textLength="310">by 23 Dec: 29 nights asked, 26 finished, none missing</text>
+ </g>
+</svg>

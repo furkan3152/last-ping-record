@@ -11,7 +11,7 @@ pip install https://github.com/furkan3152/last-ping/archive/refs/heads/main.zip
 lastping verify all                          # only the newest night, in half a minute: lastping verify 1
 ```
 
-A night's question and all answers are committed before anybody can know the truth. The commits are made by the nightly job.
+A night's question and all answers are committed before anybody can know the truth. The first two nights were committed by hand. Since 24 December 2026, 12:50 UTC, the nightly job makes the commits.
 
 ## What is in here
 
@@ -33,6 +33,10 @@ A night's question and all answers are committed before anybody can know the tru
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
 After 16 days the large source files of a night leave the folder, and so do the files that are out of the race. They stay in the history of this repository.
+
+## Licence
+
+Everything that we made ourselves is free to use, for any purpose: [MIT](LICENSE). The files of the miners belong to those who made them. They are here so that everybody can run them again.
 
 ## Sources
 
