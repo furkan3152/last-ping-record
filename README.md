@@ -6,6 +6,7 @@ Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answe
 Check it yourself:
 
 ```bash
+python3 -m venv lp && . lp/bin/activate          # on Windows: py -m venv lp, then lp\Scripts\activate
 pip install https://github.com/furkan3152/last-ping/archive/refs/heads/main.zip
 lastping verify all                          # only the newest night, in half a minute: lastping verify 1
 ```

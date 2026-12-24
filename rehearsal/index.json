@@ -28,7 +28,7 @@
   "since": null
  },
  "best": "currents-around-8",
- "burned": 0.49456026588178825,
+ "burned": 0.49456026588178736,
  "last_payment": {
   "at": "2026-12-23T06:30:00Z",
   "nights": [
@@ -83,6 +83,7 @@
  "line": [
   {
    "against": null,
+   "asks": null,
    "base": true,
    "block": -1,
    "days": [],
@@ -102,6 +103,7 @@
   },
   {
    "against": null,
+   "asks": null,
    "base": true,
    "block": -1,
    "days": [],
@@ -121,6 +123,7 @@
   },
   {
    "against": null,
+   "asks": null,
    "base": true,
    "block": -1,
    "days": [],
@@ -140,6 +143,7 @@
   },
   {
    "against": "strong",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 1,
    "days": [
@@ -159,15 +163,16 @@
    },
    "locked_at": 1795636800.0,
    "note": "",
-   "ratio": 0.9628428668063473,
+   "ratio": 0.9628428668063487,
    "sha256": "ad21a8a3dda344129488025015eb01264d3426ef79b57280d745e287a8d37be4",
-   "share": 0.08152529420739164,
+   "share": 0.08152529420739242,
    "status": "champion",
    "url": "https://rehearsal.invalid/past-winds.onnx",
    "why": ""
   },
   {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 2,
    "days": [
@@ -196,6 +201,7 @@
   },
   {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 3,
    "days": [
@@ -215,7 +221,7 @@
    },
    "locked_at": 1795896000.0,
    "note": "",
-   "ratio": 1.0030102661790026,
+   "ratio": 1.0030102661790012,
    "sha256": "8f010942abf4d082de56b31b28cdf45dc6a4a8e53d89cc338311084dd67b2a10",
    "share": 0.0,
    "status": "waiting",
@@ -224,6 +230,7 @@
   },
   {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 4,
    "days": [
@@ -243,7 +250,7 @@
    },
    "locked_at": 1795982400.0,
    "note": "",
-   "ratio": 1.0026873518738322,
+   "ratio": 1.0026873518738313,
    "sha256": "d6b80cc2fe97efbf63936b4a7f13c1b01abe87f4a9b0ca80af78715ed868f482",
    "share": 0.0,
    "status": "waiting",
@@ -252,6 +259,7 @@
   },
   {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 5,
    "days": [
@@ -271,7 +279,7 @@
    },
    "locked_at": 1796068800.0,
    "note": "",
-   "ratio": 0.9860844156447736,
+   "ratio": 0.9860844156447732,
    "sha256": "4b7e3478ad32f09f76e404c457bf55c198c9db558724d86a5935dcbeae7b2979",
    "share": 0.0,
    "status": "waiting",
@@ -280,6 +288,7 @@
   },
   {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 6,
    "days": [
@@ -299,15 +308,16 @@
    },
    "locked_at": 1796414400.0,
    "note": "",
-   "ratio": 0.965420293071637,
+   "ratio": 0.9654202930716367,
    "sha256": "4c1f372a09845ba7d33e26ca78ad39e6f620bc00a4e5b36be81587fd559774f1",
-   "share": 0.1268308570236283,
+   "share": 0.12683085702362873,
    "status": "champion",
    "url": "https://rehearsal.invalid/five-networks.onnx",
    "why": ""
   },
   {
    "against": "five-networks-6",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 7,
    "days": [
@@ -327,7 +337,7 @@
    },
    "locked_at": 1796587200.0,
    "note": "",
-   "ratio": 1.0209727186497264,
+   "ratio": 1.0209727186497268,
    "sha256": "77047c1fa3e0750d3127ffb84241cab6d8ee2663c632f61fc00e73dc33ba8a7d",
    "share": 0.0,
    "status": "waiting",
@@ -336,6 +346,7 @@
   },
   {
    "against": "five-networks-6",
+   "asks": 0.020000000000000018,
    "base": false,
    "block": 8,
    "days": [
@@ -355,9 +366,9 @@
    },
    "locked_at": 1796846400.0,
    "note": "",
-   "ratio": 0.9105678846891121,
+   "ratio": 0.9105678846891128,
    "sha256": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
-   "share": 0.29708358288719183,
+   "share": 0.29708358288719144,
    "status": "champion",
    "url": "https://rehearsal.invalid/currents-around.onnx",
    "why": ""

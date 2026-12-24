@@ -8,6 +8,7 @@
  "verdicts": {
   "five-networks": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -15,6 +16,7 @@
   },
   "past-winds": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -22,6 +24,7 @@
   },
   "plain": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -29,6 +32,7 @@
   },
   "starter": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -36,6 +40,7 @@
   },
   "strong": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,

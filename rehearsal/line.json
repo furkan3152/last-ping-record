@@ -1,6 +1,6 @@
 {
  "best": "currents-around-8",
- "burned": 0.49456026588178825,
+ "burned": 0.49456026588178736,
  "nights": [
   "2026-11-25",
   "2026-11-26",
@@ -34,14 +34,15 @@
   "night": "2026-12-18"
  },
  "shares": {
-  "currents-around-8": 0.29708358288719183,
-  "five-networks-6": 0.1268308570236283,
-  "past-winds-1": 0.08152529420739164
+  "currents-around-8": 0.29708358288719144,
+  "five-networks-6": 0.12683085702362873,
+  "past-winds-1": 0.08152529420739242
  },
  "updated_at": "2026-12-23T06:30:00Z",
  "verdicts": {
   "average-5": {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -50,11 +51,12 @@
     "2026-12-20"
    ],
    "note": "",
-   "ratio": 0.9860844156447736,
+   "ratio": 0.9860844156447732,
    "status": "waiting"
   },
   "bluff-7": {
    "against": "five-networks-6",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -63,11 +65,12 @@
     "2026-12-20"
    ],
    "note": "",
-   "ratio": 1.0209727186497264,
+   "ratio": 1.0209727186497268,
    "status": "waiting"
   },
   "currents-around-8": {
    "against": "five-networks-6",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-10",
     "2026-12-11",
@@ -76,11 +79,12 @@
     "2026-12-14"
    ],
    "note": "",
-   "ratio": 0.9105678846891121,
+   "ratio": 0.9105678846891128,
    "status": "champion"
   },
   "exact-copy-2": {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -94,6 +98,7 @@
   },
   "five-networks-6": {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-05",
     "2026-12-06",
@@ -102,11 +107,12 @@
     "2026-12-09"
    ],
    "note": "",
-   "ratio": 0.965420293071637,
+   "ratio": 0.9654202930716367,
    "status": "champion"
   },
   "nearly-a-copy-3": {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -115,11 +121,12 @@
     "2026-12-20"
    ],
    "note": "",
-   "ratio": 1.0030102661790026,
+   "ratio": 1.0030102661790012,
    "status": "waiting"
   },
   "past-winds-1": {
    "against": "strong",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-11-26",
     "2026-11-27",
@@ -128,11 +135,12 @@
     "2026-11-30"
    ],
    "note": "",
-   "ratio": 0.9628428668063473,
+   "ratio": 0.9628428668063487,
    "status": "champion"
   },
   "plain": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -140,6 +148,7 @@
   },
   "same-recipe-4": {
    "against": "past-winds-1",
+   "asks": 0.020000000000000018,
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -148,11 +157,12 @@
     "2026-12-20"
    ],
    "note": "",
-   "ratio": 1.0026873518738322,
+   "ratio": 1.0026873518738313,
    "status": "waiting"
   },
   "starter": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
@@ -160,6 +170,7 @@
   },
   "strong": {
    "against": null,
+   "asks": null,
    "days": [],
    "note": "",
    "ratio": null,
