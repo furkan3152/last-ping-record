@@ -7,7 +7,7 @@
   "strong": "9b16ebb24cfe8dc34f8ef1c26f430caa3017e18154fccb10d254e88a23bddc0a"
  },
  "broken": {},
- "built_at": "2026-12-24T06:48:48Z",
+ "built_at": "2026-12-24T18:56:50Z",
  "cases": 1164,
  "dropped": {
   "aboard": 2,
@@ -25,7 +25,9 @@
   "strong": "813e80bb1ba7186c54021af39b62136beb02a11614fc076581f86a4b8fe897fb"
  },
  "fingerprint": "a5d41438983801938015feced947fa43543b06381a17f26d2d27c5b032ff6c5d",
+ "machine": "Linux x86_64 AVX2 FMA3 AVX512F, onnxruntime 1.32.0",
  "night": "2026-12-24",
+ "on_chain": null,
  "package": "f9a9ea2206b928b78fd142a5fc7c7236fa51ddf451e05280b31cd73adc2c96fd",
  "sources": [
   [

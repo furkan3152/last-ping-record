@@ -193,8 +193,8 @@
    "why": ""
   }
  ],
- "netuid": null,
- "network": null,
+ "netuid": 775,
+ "network": "test",
  "nights": [
   {
    "built_at": "2026-12-23T21:41:05Z",
@@ -214,7 +214,7 @@
    "world": true
   },
   {
-   "built_at": "2026-12-24T06:48:48Z",
+   "built_at": "2026-12-24T18:56:50Z",
    "cases": 1164,
    "files": 5,
    "fingerprint": "a5d41438983801938015feced947fa43543b06381a17f26d2d27c5b032ff6c5d",
@@ -267,6 +267,6 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T18:50:56Z",
+ "updated_at": "2026-12-24T18:57:19Z",
  "window": []
 }
