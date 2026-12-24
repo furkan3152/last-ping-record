@@ -2,8 +2,9 @@
  "best": null,
  "burned": 1.0,
  "nights": [],
+ "reached": null,
  "shares": {},
- "updated_at": "2026-12-23T23:26:50Z",
+ "updated_at": "2026-12-24T06:48:48Z",
  "verdicts": {
   "five-networks": {
    "against": null,

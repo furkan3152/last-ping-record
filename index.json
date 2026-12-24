@@ -1,13 +1,13 @@
 {
  "adrift": {
-  "asked": 6,
+  "asked": 12,
   "marks": {
    "24": {
-    "inside": 0,
-    "kept": null,
-    "miss": null,
-    "n": 0,
-    "stayed": null
+    "inside": 1,
+    "kept": 20.2,
+    "miss": 13.0,
+    "n": 1,
+    "stayed": 10.7
    },
    "48": {
     "inside": 0,
@@ -27,21 +27,21 @@
   "now": [
    {
     "code": "21413",
-    "far": 660,
+    "far": 670,
     "i": 0,
-    "last": 1797987600,
+    "last": 1798074000,
     "name": "700 sea miles ESE of Tokyo, JP",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2026-09-06",
     "why": null
    },
    {
     "code": "41044",
-    "far": 15,
+    "far": 14,
     "i": null,
-    "last": 1798066800,
+    "last": 1798092000,
     "name": "330 sea miles NE St Martin Is",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2026-12-18",
     "why": "stranded"
    },
@@ -49,19 +49,19 @@
     "code": "41y10",
     "far": 3479,
     "i": 1,
-    "last": 1798066800,
+    "last": 1798092000,
     "name": "Adrift hull from 41010",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2025-07-06",
     "why": null
    },
    {
     "code": "42057",
-    "far": 163,
+    "far": 171,
     "i": 2,
-    "last": 1798066800,
+    "last": 1798092000,
     "name": "195 sea miles WSW of Negril, Jamaica",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2026-12-12",
     "why": null
    },
@@ -71,7 +71,7 @@
     "i": 3,
     "last": 1798030800,
     "name": "240 sea miles SW of Manzanillo, MX",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2025-12-05",
     "why": null
    },
@@ -81,17 +81,17 @@
     "i": 4,
     "last": 1798030800,
     "name": "360 sea miles South of Acapulco, MX",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2026-11-03",
     "why": null
    },
    {
     "code": "44027",
-    "far": 45,
+    "far": 37,
     "i": 5,
-    "last": 1798066800,
+    "last": 1798092000,
     "name": "20 sea miles SE of Jonesport, ME",
-    "night": "2026-12-23",
+    "night": "2026-12-24",
     "since": "2026-12-16",
     "why": null
    }
@@ -197,7 +197,7 @@
    "files": 5,
    "fingerprint": "b4183dbd3338814112711a92973f54c20c82f24b9aafbd47e75b882c9ef42d4c",
    "known": [
-    null,
+    1171,
     null,
     null
    ],
@@ -207,18 +207,61 @@
    "shown": "five-networks",
    "valid": true,
    "world": true
+  },
+  {
+   "built_at": "2026-12-24T06:48:48Z",
+   "cases": 1164,
+   "files": 5,
+   "fingerprint": "a5d41438983801938015feced947fa43543b06381a17f26d2d27c5b032ff6c5d",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2026-12-24",
+   "note": "",
+   "on_chain": null,
+   "shown": "five-networks",
+   "valid": true,
+   "world": true
   }
  ],
+ "reached": null,
  "replay": false,
  "scores": {},
  "silent": {
-  "asked": 0,
+  "asked": 3,
   "back": [],
   "inside": 0,
-  "now": [],
+  "now": [
+   {
+    "code": "2101851",
+    "i": 0,
+    "last": 1797937200,
+    "lat": 33.446,
+    "lon": -140.1354,
+    "night": "2026-12-24"
+   },
+   {
+    "code": "6301643",
+    "i": 1,
+    "last": 1797955200,
+    "lat": 73.1008,
+    "lon": -6.4198,
+    "night": "2026-12-24"
+   },
+   {
+    "code": "7810515",
+    "i": 2,
+    "last": 1797976800,
+    "lat": 30.1774,
+    "lon": -144.6111,
+    "night": "2026-12-24"
+   }
+  ],
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-23T23:26:50Z",
+ "updated_at": "2026-12-24T06:49:41Z",
  "window": []
 }
