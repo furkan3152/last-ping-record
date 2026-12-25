@@ -288,9 +288,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-24T23:05:02Z",
+ "updated_at": "2026-12-25T01:20:56Z",
  "validators": {
-  "block": 8734105,
+  "block": 8734785,
   "rows": [
    {
     "copied_from": null,
@@ -300,7 +300,7 @@
     "stake": 1.0,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-24T21:08:00Z",
+    "voted_at": "2026-12-25T00:51:24Z",
     "work": "this record"
    }
   ]
