@@ -220,7 +220,7 @@
    "fingerprint": "b4183dbd3338814112711a92973f54c20c82f24b9aafbd47e75b882c9ef42d4c",
    "known": [
     1171,
-    null,
+    1172,
     null
    ],
    "night": "2026-12-23",
@@ -236,7 +236,7 @@
    "files": 5,
    "fingerprint": "a5d41438983801938015feced947fa43543b06381a17f26d2d27c5b032ff6c5d",
    "known": [
-    null,
+    1162,
     null,
     null
    ],
@@ -252,6 +252,23 @@
    "shown": "five-networks",
    "valid": true,
    "world": true
+  },
+  {
+   "built_at": "2026-12-25T07:45:27Z",
+   "cases": 1171,
+   "files": 5,
+   "fingerprint": "6bd462fae15241e535cb26e4fc872b5b49882fedcbfee8bcbde8632c426ed4dc",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2026-12-25",
+   "note": "",
+   "on_chain": null,
+   "shown": "five-networks",
+   "valid": true,
+   "world": false
   }
  ],
  "reached": null,
@@ -290,19 +307,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T07:23:45Z",
+ "updated_at": "2026-12-25T07:48:42Z",
  "validators": {
-  "block": 8736599,
+  "block": 8736723,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
-    "night": "2026-12-24",
-    "stake": 0.9299418572416508,
+    "night": "2026-12-25",
+    "stake": 0.9299499877622478,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-25T06:53:36Z",
+    "voted_at": "2026-12-25T07:44:12Z",
     "work": "this record"
    },
    {
@@ -310,7 +327,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": null,
-    "stake": 0.03503235302762585,
+    "stake": 0.0350282873863298,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-25T05:43:24Z",
@@ -321,7 +338,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": null,
-    "stake": 0.03502578973072337,
+    "stake": 0.03502172485142235,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-25T07:23:12Z",
