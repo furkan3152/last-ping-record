@@ -1,7 +1,7 @@
 # Last Ping, the public record
 
 Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, scored and paid, one folder per night. The
-[page](https://furkan3152.github.io/last-ping/) shows nothing that is not in here.
+[page](https://lastping.org/) shows nothing that is not in here.
 
 Check it yourself:
 
@@ -33,7 +33,7 @@ A night's question and all answers are committed before anybody can know the tru
 | `status.svg` | how many nights have been asked and finished, and whether one is missing |
 | `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
 | `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which none of our own files has learned from |
-| `training/columns/` | the same training set, cut into small parts for the [one-button miner](https://furkan3152.github.io/last-ping/mine.html). A miner of the page loads these 57 MB at its first start |
+| `training/columns/` | the same training set, cut into small parts for the [one-button miner](https://lastping.org/mine). A miner of the page loads these 57 MB at its first start |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
