@@ -102,10 +102,10 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-25T01:21:01Z",
+  "at": "2026-12-25T04:32:55Z",
   "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
   "nights": [],
-  "note": "ChainError: Hotkey 5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik is not registered on netuid 775.",
+  "note": "The node rejected the extrinsic as a bad request (unclassified validity failure).",
   "ok": false,
   "owner": 0,
   "shares": {},
@@ -288,9 +288,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T04:32:51Z",
+ "updated_at": "2026-12-25T04:33:46Z",
  "validators": {
-  "block": 8735744,
+  "block": 8735749,
   "rows": [
    {
     "copied_from": null,
