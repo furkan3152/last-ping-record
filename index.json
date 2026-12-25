@@ -105,11 +105,12 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-25T07:51:43Z",
+  "at": "2026-12-25T13:51:15Z",
+  "block_hash": "0x0795f3d1e0954d277534ea5eea95430046c82780727db4f59645d6dfc40e8b09",
+  "extrinsic": "8738538-0006",
   "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
   "nights": [],
-  "note": "ChainError: Weights on netuid 775 were last set 9 blocks ago; the rate limit is 100 blocks. Retry in ~91 blocks (~1092s).",
-  "ok": false,
+  "ok": true,
   "owner": 0,
   "rules": 1,
   "shares": {},
@@ -315,16 +316,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T13:51:11Z",
+ "updated_at": "2026-12-25T13:51:57Z",
  "validators": {
-  "block": 8738536,
+  "block": 8738540,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.9346721972393103,
+    "stake": 0.9346741652705374,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-25T12:51:12Z",
@@ -335,10 +336,10 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.032666961450188284,
+    "stake": 0.03266597734238868,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-25T07:50:24Z",
+    "voted_at": "2026-12-25T13:51:24Z",
     "work": "this record"
    },
    {
@@ -346,7 +347,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.03266084131050146,
+    "stake": 0.032659857387073984,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-25T13:21:12Z",
