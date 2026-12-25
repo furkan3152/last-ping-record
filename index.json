@@ -288,16 +288,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T04:33:49Z",
+ "updated_at": "2026-12-25T05:43:01Z",
  "validators": {
-  "block": 8735749,
+  "block": 8736095,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-24",
-    "stake": 0.9290967656726467,
+    "stake": 0.9293837261011624,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-25T00:51:24Z",
