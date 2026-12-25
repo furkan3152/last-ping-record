@@ -1,14 +1,13 @@
 # Last Ping, the public record
 
-Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, scored and paid, one folder per night. The
-[page](https://lastping.org/) shows nothing that is not in here.
+Everything [Last Ping](https://github.com/furkan3152/last-ping) has asked, answered, scored and paid, one folder per night. Every night, map, score and payment on the [page](https://lastping.org/) comes from here.
 
 Check it yourself:
 
 ```bash
-python3 -m venv lp && . lp/bin/activate          # on Windows: py -m venv lp, then lp\Scripts\activate
+python3 -m venv lp && . lp/bin/activate   # Windows: py -m venv lp, then lp\Scripts\activate
 pip install https://github.com/furkan3152/last-ping/archive/refs/heads/main.zip
-lastping verify all                          # only the newest night, in half a minute: lastping verify 1
+lastping verify all                       # only the newest night: lastping verify 1
 ```
 
 A night's question and all answers are committed before anybody can know the truth. The first two nights were committed by hand. Since 24 December 2026, 12:50 UTC, the nightly job makes the commits.
@@ -32,7 +31,7 @@ A night's question and all answers are committed before anybody can know the tru
 | `payments.jsonl` | every time weights were sent to the chain |
 | `status.svg` | how many nights have been asked and finished, and whether one is missing |
 | `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
-| `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which none of our own files has learned from |
+| `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which the five unpaid files have not learned from |
 | `training/columns/` | the same training set, cut into small parts for the [one-button miner](https://lastping.org/mine). A miner of the page loads these 57 MB at its first start |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
