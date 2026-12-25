@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 14,
+    "far": 15,
     "i": 1,
-    "last": 1798189200,
+    "last": 1798200000,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-25",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3468,
+    "far": 3465,
     "i": 2,
-    "last": 1798189200,
+    "last": 1798200000,
     "name": "Adrift hull from 41010",
     "night": "2026-12-25",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 198,
+    "far": 199,
     "i": 3,
-    "last": 1798189200,
+    "last": 1798200000,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-25",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 36,
+    "far": 37,
     "i": 6,
-    "last": 1798189200,
+    "last": 1798200000,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-25",
     "since": "2026-12-16",
@@ -328,9 +328,9 @@
   "returned": 1,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T09:34:58Z",
+ "updated_at": "2026-12-25T12:50:54Z",
  "validators": {
-  "block": 8737255,
+  "block": 8738234,
   "rows": [
    {
     "copied_from": null,
@@ -340,7 +340,7 @@
      "ours": true
     },
     "night": "2026-12-25",
-    "stake": 0.9311039275008025,
+    "stake": 0.9344051317064398,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-25T09:34:24Z",
@@ -355,7 +355,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-25",
-    "stake": 0.034451263463616495,
+    "stake": 0.03280050672579188,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-25T07:50:24Z",
@@ -370,7 +370,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-25",
-    "stake": 0.03444480903558094,
+    "stake": 0.03279436156776836,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-25T07:49:36Z",
