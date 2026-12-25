@@ -102,11 +102,12 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-25T04:32:55Z",
+  "at": "2026-12-25T05:42:59Z",
+  "block_hash": "0x6fb250710875aff1ee7a6f927b30f49b466ad50d69f7d912c7295679d2999df8",
+  "extrinsic": "8736098-0006",
   "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
   "nights": [],
-  "note": "The node rejected the extrinsic as a bad request (unclassified validity failure).",
-  "ok": false,
+  "ok": true,
   "owner": 0,
   "shares": {},
   "to": {
@@ -288,9 +289,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T05:42:55Z",
+ "updated_at": "2026-12-25T05:43:56Z",
  "validators": {
-  "block": 8736095,
+  "block": 8736100,
   "rows": [
    {
     "copied_from": null,
@@ -302,6 +303,28 @@
     "uid": 0,
     "voted_at": "2026-12-25T00:51:24Z",
     "work": "this record"
+   },
+   {
+    "copied_from": null,
+    "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
+    "label": {},
+    "night": null,
+    "stake": 0.03531144474426719,
+    "trust": 0.0,
+    "uid": 4,
+    "voted_at": "2026-12-25T05:43:24Z",
+    "work": "none"
+   },
+   {
+    "copied_from": null,
+    "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
+    "label": {},
+    "night": null,
+    "stake": 0.035304829154570366,
+    "trust": 0.0,
+    "uid": 3,
+    "voted_at": "2026-12-25T05:43:24Z",
+    "work": "none"
    }
   ]
  },
