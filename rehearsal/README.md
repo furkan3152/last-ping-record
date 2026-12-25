@@ -23,12 +23,10 @@ and `payments.jsonl` holds what would have been paid.
 
 The rest, 49.5%, nobody had earned. It would have been burned.
 
-Three things differ from a live night:
+Two things differ from a live night:
 
 - Forecasts of the currents are marked as missing, because nobody keeps old ones.
 - Buoy reports that came in late are there, because we read them later.
-- `currents-around-8.onnx` is not here yet. It is our own best file of the rehearsal, better than what we enter on the live subnet, so whoever matches it first gets that
-  step. We publish it when somebody has, and at the latest when the contest closes on 19 January 2027. Its fingerprint and all its answers are here.
 
 Check it: `lastping verify all --record https://furkan3152.github.io/last-ping-record/rehearsal` (all nights, over ten minutes), or one night in
 half a minute: `lastping verify 2026-12-09` with the same address.
