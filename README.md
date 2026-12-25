@@ -28,6 +28,7 @@ A night's question and all answers are committed before anybody can know the tru
 | `watch/feed.xml` | a feed: every new map of these buoys, and a day later how far off it was |
 | `files/<sha256>.onnx` | every file, as first downloaded |
 | `entries.json`, `line.json` | every lock, as first seen, and who stands on the line |
+| `labels.json` | names, written by hand: which validators and entries are ours, and which of our entries are cheats |
 | `payments.jsonl` | every time weights were sent to the chain |
 | `status.svg` | how many nights have been asked and finished, and whether one is missing |
 | `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
