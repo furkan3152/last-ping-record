@@ -102,7 +102,7 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-24T23:04:26Z",
+  "at": "2026-12-25T01:21:01Z",
   "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
   "nights": [],
   "note": "ChainError: Hotkey 5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik is not registered on netuid 775.",
@@ -288,9 +288,9 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T01:20:56Z",
+ "updated_at": "2026-12-25T01:21:45Z",
  "validators": {
-  "block": 8734785,
+  "block": 8734789,
   "rows": [
    {
     "copied_from": null,
