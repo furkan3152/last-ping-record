@@ -2,6 +2,17 @@
  {
   "code": "2101851",
   "file": "five-networks",
+  "heard": {
+   "after": 59.0,
+   "area90": 4360,
+   "inside": true,
+   "miss": 10.9,
+   "swept": 401.1,
+   "xy": [
+    37.45,
+    22.76
+   ]
+  },
   "last": 1797937200,
   "lat": 33.446,
   "lon": -140.1354,
