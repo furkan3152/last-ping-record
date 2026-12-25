@@ -17,10 +17,10 @@ A night's question and all answers are committed before anybody can know the tru
 
 | | |
 |---|---|
-| `nights/<date>/package.npz` | the question: tracks, winds and currents, frozen six hours after midnight UTC |
+| `nights/<date>/package.npz` | the question: tracks, winds and currents, frozen at the first pass from 06:00 UTC on for which NOAA's list covers the night. That can be hours later: the first three nights were frozen at 21:41, 06:49 and 07:40 UTC |
 | `nights/<date>/maps/` | what every file answered |
 | `nights/<date>/night.json` | fingerprints of the question and of all answers, and where the source data came from |
-| `nights/<date>/truth-24.npz`, `-48`, `-72` | where the buoys really were, frozen six hours after each of these hours |
+| `nights/<date>/truth-24.npz`, `-48`, `-72` | where the buoys really were, frozen six hours after each of these hours or, if NOAA's list is late, at the first pass after that |
 | `nights/<date>/scores.json` | the scores |
 | `nights/<date>/silent.json` | buoys of the public list that really fell silent, with our maps and, if they came back, with the place |
 | `nights/<date>/adrift.json`, `adrift/` | anchored weather and tsunami buoys that tore loose, with our maps and what became of them |
