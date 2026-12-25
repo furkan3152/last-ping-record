@@ -3,18 +3,18 @@
   "asked": 12,
   "marks": {
    "24": {
-    "inside": 8,
-    "kept": 12.3,
+    "inside": 12,
+    "kept": 12.2,
     "miss": 9.0,
-    "n": 8,
+    "n": 12,
     "stayed": 23.6
    },
    "48": {
-    "inside": 0,
-    "kept": null,
-    "miss": null,
-    "n": 0,
-    "stayed": null
+    "inside": 1,
+    "kept": 52.3,
+    "miss": 28.2,
+    "n": 1,
+    "stayed": 7.7
    },
    "72": {
     "inside": 0,
@@ -27,9 +27,9 @@
   "now": [
    {
     "code": "21413",
-    "far": 670,
+    "far": 665,
     "i": 0,
-    "last": 1798074000,
+    "last": 1798160400,
     "name": "700 sea miles ESE of Tokyo, JP",
     "night": "2026-12-24",
     "since": "2026-09-06",
@@ -39,7 +39,7 @@
     "code": "41044",
     "far": 14,
     "i": null,
-    "last": 1798156800,
+    "last": 1798178400,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-24",
     "since": "2026-12-18",
@@ -47,9 +47,9 @@
    },
    {
     "code": "41y10",
-    "far": 3474,
+    "far": 3471,
     "i": 1,
-    "last": 1798156800,
+    "last": 1798178400,
     "name": "Adrift hull from 41010",
     "night": "2026-12-24",
     "since": "2025-07-06",
@@ -57,9 +57,9 @@
    },
    {
     "code": "42057",
-    "far": 189,
+    "far": 196,
     "i": 2,
-    "last": 1798156800,
+    "last": 1798178400,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-24",
     "since": "2026-12-12",
@@ -87,9 +87,9 @@
    },
    {
     "code": "44027",
-    "far": 36,
+    "far": 33,
     "i": 5,
-    "last": 1798156800,
+    "last": 1798178400,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-24",
     "since": "2026-12-16",
@@ -289,20 +289,53 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T00:51:56Z",
+ "updated_at": "2026-12-25T06:52:10Z",
  "validators": {
-  "block": 8734640,
+  "block": 8736441,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
-    "label": {},
+    "label": {
+     "name": "Our nightly job",
+     "ours": true
+    },
     "night": "2026-12-24",
-    "stake": 1.0,
+    "stake": 0.9299418572416508,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-25T00:51:24Z",
     "work": "this record"
+   },
+   {
+    "copied_from": null,
+    "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
+    "label": {
+     "name": "Our third validator",
+     "ours": true,
+     "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
+    },
+    "night": null,
+    "stake": 0.03503235302762585,
+    "trust": 1.0,
+    "uid": 4,
+    "voted_at": "2026-12-25T05:43:24Z",
+    "work": "none"
+   },
+   {
+    "copied_from": null,
+    "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
+    "label": {
+     "name": "Our second validator",
+     "ours": true,
+     "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
+    },
+    "night": null,
+    "stake": 0.03502578973072337,
+    "trust": 1.0,
+    "uid": 3,
+    "voted_at": "2026-12-25T05:43:24Z",
+    "work": "none"
    }
   ]
  },
