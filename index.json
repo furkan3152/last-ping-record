@@ -3,13 +3,15 @@
   "asked": 12,
   "marks": {
    "24": {
-    "inside": 3,
-    "kept": 18.5,
-    "miss": 9.3,
-    "n": 3,
-    "stayed": 23.6
+    "buoys": 2,
+    "inside": 2,
+    "kept": 19.4,
+    "miss": 10.6,
+    "n": 2,
+    "stayed": 17.1
    },
    "48": {
+    "buoys": 0,
     "inside": 0,
     "kept": null,
     "miss": null,
@@ -17,6 +19,7 @@
     "stayed": null
    },
    "72": {
+    "buoys": 0,
     "inside": 0,
     "kept": null,
     "miss": null,
@@ -312,19 +315,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T07:52:21Z",
+ "updated_at": "2026-12-25T13:51:11Z",
  "validators": {
-  "block": 8736742,
+  "block": 8738536,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.9299523448479408,
+    "stake": 0.9346721972393103,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-25T07:44:12Z",
+    "voted_at": "2026-12-25T12:51:12Z",
     "work": "this record"
    },
    {
@@ -332,7 +335,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.035027108733073305,
+    "stake": 0.032666961450188284,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-25T07:50:24Z",
@@ -343,10 +346,10 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.03502054641898605,
+    "stake": 0.03266084131050146,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-25T07:49:36Z",
+    "voted_at": "2026-12-25T13:21:12Z",
     "work": "this record"
    }
   ]
