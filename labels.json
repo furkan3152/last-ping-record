@@ -17,6 +17,12 @@
   "name": "Currents around, one network",
   "ours": true
  },
+ "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb": {
+  "about": "our own test of the one-button miner: ten small networks, trained for minutes",
+  "cheat": false,
+  "name": "Button test",
+  "ours": true
+ },
  "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik": {
   "name": "Our second validator",
   "ours": true,
