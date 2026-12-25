@@ -26,7 +26,13 @@
  "fingerprint": "6bd462fae15241e535cb26e4fc872b5b49882fedcbfee8bcbde8632c426ed4dc",
  "machine": "Linux x86_64 AVX2 FMA3 AVX512F, onnxruntime 1.32.0",
  "night": "2026-12-25",
- "on_chain": null,
+ "on_chain": {
+  "at": "2026-12-25T07:43:36+00:00",
+  "block_hash": "0xa9ef53d9ffa76d2ec81cf38f78bf909346420ae6c9ac0414b80692ccc03a19d6",
+  "extrinsic": "8736699-0006",
+  "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+  "ok": true
+ },
  "package": "9228be0b90116ee75d5cc6433cb86913850fdc75dc1773e407a0731c82b88354",
  "rules": 1,
  "sources": [

@@ -102,9 +102,9 @@
  "best": null,
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-25T06:52:17Z",
-  "block_hash": "0x246dad818e2d1eb3da7d05035e30704428a5fc628f105f099d76d01680e85914",
-  "extrinsic": "8736449-0006",
+  "at": "2026-12-25T07:43:24Z",
+  "block_hash": "0x645aeebb7c2232caf7b9b9e1cfd7a185e3e34b65321461e78264d74956f8d811",
+  "extrinsic": "8736702-0006",
   "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
   "nights": [],
   "ok": true,
@@ -265,7 +265,13 @@
    ],
    "night": "2026-12-25",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2026-12-25T07:43:36+00:00",
+    "block_hash": "0xa9ef53d9ffa76d2ec81cf38f78bf909346420ae6c9ac0414b80692ccc03a19d6",
+    "extrinsic": "8736699-0006",
+    "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -319,9 +325,9 @@
   "returned": 1,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T07:42:52Z",
+ "updated_at": "2026-12-25T07:44:45Z",
  "validators": {
-  "block": 8736694,
+  "block": 8736704,
   "rows": [
    {
     "copied_from": null,
@@ -330,11 +336,11 @@
      "name": "Our nightly job",
      "ours": true
     },
-    "night": "2026-12-24",
+    "night": "2026-12-25",
     "stake": 0.9299499877622478,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-25T06:53:36Z",
+    "voted_at": "2026-12-25T07:44:12Z",
     "work": "this record"
    },
    {
