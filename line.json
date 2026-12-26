@@ -1,10 +1,12 @@
 {
- "best": null,
+ "best": "five-networks",
  "burned": 1.0,
- "nights": [],
+ "nights": [
+  "2026-12-23"
+ ],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-26T01:51:23Z",
+ "updated_at": "2026-12-26T07:50:49Z",
  "verdicts": {
   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
    "against": null,
