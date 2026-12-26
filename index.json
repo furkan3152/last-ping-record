@@ -4,35 +4,35 @@
   "marks": {
    "24": {
     "buoys": 6,
-    "inside": 12,
-    "kept": 14.4,
-    "miss": 11.0,
-    "n": 12,
-    "stayed": 23.7
+    "inside": 13,
+    "kept": 15.3,
+    "miss": 12.7,
+    "n": 13,
+    "stayed": 23.6
    },
    "48": {
     "buoys": 6,
-    "inside": 5,
-    "kept": 32.6,
-    "miss": 23.9,
-    "n": 6,
-    "stayed": 43.0
+    "inside": 9,
+    "kept": 27.4,
+    "miss": 21.9,
+    "n": 10,
+    "stayed": 36.2
    },
    "72": {
-    "buoys": 0,
-    "inside": 0,
-    "kept": null,
-    "miss": null,
-    "n": 0,
-    "stayed": null
+    "buoys": 1,
+    "inside": 1,
+    "kept": 65.0,
+    "miss": 18.6,
+    "n": 1,
+    "stayed": 26.0
    }
   },
   "now": [
    {
     "code": "21413",
-    "far": 665,
+    "far": 677,
     "i": 0,
-    "last": 1798160400,
+    "last": 1798246800,
     "name": "700 sea miles ESE of Tokyo, JP",
     "night": "2026-12-25",
     "since": "2026-09-06",
@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 20,
+    "far": 22,
     "i": 1,
-    "last": 1798243200,
+    "last": 1798264800,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-25",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3462,
+    "far": 3461,
     "i": 2,
-    "last": 1798243200,
+    "last": 1798264800,
     "name": "Adrift hull from 41010",
     "night": "2026-12-25",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 209,
+    "far": 215,
     "i": 3,
-    "last": 1798243200,
+    "last": 1798264800,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-25",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 36,
+    "far": 31,
     "i": 6,
-    "last": 1798243200,
+    "last": 1798264800,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-25",
     "since": "2026-12-16",
@@ -466,9 +466,9 @@
   "returned": 1,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-26T00:52:11Z",
+ "updated_at": "2026-12-26T06:52:26Z",
  "validators": {
-  "block": 8741841,
+  "block": 8743642,
   "rows": [
    {
     "copied_from": null,
@@ -478,7 +478,7 @@
      "ours": true
     },
     "night": "2026-12-25",
-    "stake": 0.9444795409969923,
+    "stake": 0.9463869357651474,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-26T00:51:36Z",
@@ -493,10 +493,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-25",
-    "stake": 0.027762830173392608,
+    "stake": 0.026809043441734143,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-25T19:51:24Z",
+    "voted_at": "2026-12-26T01:51:48Z",
     "work": "this record"
    },
    {
@@ -508,10 +508,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-25",
-    "stake": 0.027757628829615136,
+    "stake": 0.026804020793118357,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-25T19:21:24Z",
+    "voted_at": "2026-12-26T01:21:36Z",
     "work": "this record"
    }
   ]
