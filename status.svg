@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="577" height="20" role="img">
- <title>Last Ping: the nightly exam has been live since 23 December 2026. By the night of 25 December 2026: 3 nights asked, 0 finished, none missing. A night is finished when the buoys have marked it, after three days. It is subnet 775 on the Bittensor testnet.</title>
+ <title>Last Ping: the nightly exam has been live since 23 December 2026. By the night of 26 December 2026: 4 nights asked, 1 finished, none missing. A night is finished when the buoys have marked it, after three days. It is subnet 775 on the Bittensor testnet.</title>
  <rect width="266" height="20" fill="#14242e"/>
  <rect x="266" width="311" height="20" fill="#2b6a99"/>
  <g fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
   <text x="7" y="14" textLength="252">testnet subnet 775, exam since 23 Dec 2026</text>
-  <text x="273" y="14" textLength="297">by 25 Dec: 3 nights asked, 0 finished, none missing</text>
+  <text x="273" y="14" textLength="297">by 26 Dec: 4 nights asked, 1 finished, none missing</text>
  </g>
 </svg>
