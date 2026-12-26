@@ -105,11 +105,13 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-26T01:51:23Z",
-  "block_hash": "0xbdd3793e2f8d48370dfd09e51fd151d1de1d0085d1fb69abb32f943f8815859e",
-  "extrinsic": "8742140-0006",
+  "at": "2026-12-26T07:53:45Z",
+  "block_hash": "0xf0b20409bb4fac57d7c51e2443c350c64e6486817f68efea1ed317ebe6bbf4e1",
+  "extrinsic": "8743954-0007",
   "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
-  "nights": [],
+  "nights": [
+   "2026-12-23"
+  ],
   "ok": true,
   "owner": 0,
   "rules": 1,
@@ -404,7 +406,13 @@
    ],
    "night": "2026-12-26",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2026-12-26T07:54:00.001000+00:00",
+    "block_hash": "0x04c88295a6b794a972e67cf11309ac9f891cc0d4bdbb15f4a2bfbeef4e1387ea",
+    "extrinsic": "8743951-0007",
+    "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": false
@@ -479,16 +487,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-26T07:53:30Z",
+ "updated_at": "2026-12-26T07:55:09Z",
  "validators": {
-  "block": 8743947,
+  "block": 8743956,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.9464472122448642,
+    "stake": 0.9464604123434259,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-26T06:54:00Z",
@@ -498,11 +506,11 @@
     "copied_from": null,
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
-    "night": "2026-12-25",
-    "stake": 0.026778902378641323,
+    "night": "2026-12-26",
+    "stake": 0.026772301711046005,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-26T01:51:48Z",
+    "voted_at": "2026-12-26T07:54:36Z",
     "work": "this record"
    },
    {
@@ -510,7 +518,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-25",
-    "stake": 0.02677388537649449,
+    "stake": 0.02676728594552803,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-26T07:24:12Z",
