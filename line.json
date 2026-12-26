@@ -4,8 +4,62 @@
  "nights": [],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-25T19:51:09Z",
+ "updated_at": "2026-12-26T01:50:52Z",
  "verdicts": {
+  "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
   "five-networks": {
    "against": null,
    "asks": null,
