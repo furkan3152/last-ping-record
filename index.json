@@ -487,19 +487,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-26T13:24:59Z",
+ "updated_at": "2026-12-26T19:21:11Z",
  "validators": {
-  "block": 8745605,
+  "block": 8747386,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-26",
-    "stake": 0.9475896580266887,
+    "stake": 0.9490992134862462,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-26T12:55:00Z",
+    "voted_at": "2026-12-26T18:51:24Z",
     "work": "this record"
    },
    {
@@ -507,10 +507,10 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-26",
-    "stake": 0.026207625975484317,
+    "stake": 0.025452777538785172,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-26T07:54:36Z",
+    "voted_at": "2026-12-26T13:51:24Z",
     "work": "unknown"
    },
    {
@@ -518,7 +518,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-26",
-    "stake": 0.02620271599782697,
+    "stake": 0.025448008974968607,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-26T13:24:24Z",
