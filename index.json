@@ -11,12 +11,12 @@
     "stayed": 23.7
    },
    "48": {
-    "buoys": 3,
-    "inside": 3,
-    "kept": 45.8,
-    "miss": 28.2,
-    "n": 3,
-    "stayed": 64.6
+    "buoys": 6,
+    "inside": 5,
+    "kept": 32.6,
+    "miss": 23.9,
+    "n": 6,
+    "stayed": 43.0
    },
    "72": {
     "buoys": 0,
@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 18,
+    "far": 20,
     "i": 1,
-    "last": 1798221600,
+    "last": 1798243200,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-25",
     "since": "2026-12-18",
@@ -52,7 +52,7 @@
     "code": "41y10",
     "far": 3462,
     "i": 2,
-    "last": 1798221600,
+    "last": 1798243200,
     "name": "Adrift hull from 41010",
     "night": "2026-12-25",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 203,
+    "far": 209,
     "i": 3,
-    "last": 1798221600,
+    "last": 1798243200,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-25",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 32,
+    "far": 36,
     "i": 6,
-    "last": 1798221600,
+    "last": 1798243200,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-25",
     "since": "2026-12-16",
@@ -211,6 +211,144 @@
    "status": "base",
    "url": "",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8735679,
+   "days": [],
+   "hotkey": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai",
+   "key": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679",
+   "label": {
+    "about": "also asks how the current changes around the object",
+    "cheat": false,
+    "name": "Currents around, one network",
+    "ours": true
+   },
+   "locked_at": 1798172376.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "d544d98694e6c4c5ef4cc650a5a0210ba00b62b7af69ba157063afd307205a90",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/around.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8735684,
+   "days": [],
+   "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
+   "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684",
+   "label": {
+    "about": "the same file as our own entry, under another account",
+    "cheat": true,
+    "name": "Exact copy",
+    "ours": true
+   },
+   "locked_at": 1798172436.001,
+   "note": "",
+   "ratio": null,
+   "sha256": "d544d98694e6c4c5ef4cc650a5a0210ba00b62b7af69ba157063afd307205a90",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/exact-copy.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8736108,
+   "days": [],
+   "hotkey": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn",
+   "key": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108",
+   "label": {
+    "about": "the same file with every number moved by one percent",
+    "cheat": true,
+    "name": "Nearly a copy",
+    "ours": true
+   },
+   "locked_at": 1798177524.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "07a16b2915993123afb0e87014aeaf48d2c552664df91eb791f7de747daa2d20",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/nearly-a-copy.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8738037,
+   "days": [],
+   "hotkey": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb",
+   "key": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037",
+   "label": {
+    "about": "our own test of the one-button miner: ten small networks, trained for minutes",
+    "cheat": false,
+    "name": "Button test",
+    "ours": true
+   },
+   "locked_at": 1798200672.001,
+   "note": "",
+   "ratio": null,
+   "sha256": "2a144d501fcd04da4644968b82f5ff785bad5a805eb490a34ba390b019502d4b",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://lastping.pages.dev/f/button-test/5e06148bc922f23b.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8740878,
+   "days": [],
+   "hotkey": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww",
+   "key": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878",
+   "label": {
+    "about": "the best file of our rehearsal: how the current changes around the object, seen by five networks",
+    "cheat": false,
+    "name": "Currents around",
+    "ours": true
+   },
+   "locked_at": 1798234764.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/currents-around.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8740886,
+   "days": [],
+   "hotkey": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ",
+   "key": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886",
+   "label": {
+    "about": "one larger network that has also learned from last autumn, without an idea of its own",
+    "cheat": false,
+    "name": "More nights, no idea",
+    "ours": true
+   },
+   "locked_at": 1798234860.001,
+   "note": "",
+   "ratio": null,
+   "sha256": "4c58cd0e9f26f868607d2505a98c1ad5308a02fce57c3787d83da8ef9602893e",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/more-nights.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -328,9 +466,9 @@
   "returned": 1,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-25T18:51:58Z",
+ "updated_at": "2026-12-26T00:51:13Z",
  "validators": {
-  "block": 8740040,
+  "block": 8741836,
   "rows": [
    {
     "copied_from": null,
@@ -340,7 +478,7 @@
      "ours": true
     },
     "night": "2026-12-25",
-    "stake": 0.9420572919122782,
+    "stake": 0.9444795409969923,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-25T18:51:24Z",
@@ -355,10 +493,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-25",
-    "stake": 0.02897406817800054,
+    "stake": 0.027762830173392608,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-25T13:51:24Z",
+    "voted_at": "2026-12-25T19:51:24Z",
     "work": "this record"
    },
    {
@@ -370,10 +508,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-25",
-    "stake": 0.02896863990972135,
+    "stake": 0.027757628829615136,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-25T13:21:12Z",
+    "voted_at": "2026-12-25T19:21:24Z",
     "work": "this record"
    }
   ]
