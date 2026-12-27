@@ -1,9 +1,9 @@
 [
  {
   "code": "21413",
-  "far": 677,
+  "far": 695,
   "i": 0,
-  "last": 1798246800,
+  "last": 1798333200,
   "name": "700 sea miles ESE of Tokyo, JP",
   "night": "2026-12-26",
   "since": "2026-09-06",
@@ -11,9 +11,9 @@
  },
  {
   "code": "41044",
-  "far": 29,
+  "far": 32,
   "i": 1,
-  "last": 1798329600,
+  "last": 1798351200,
   "name": "330 sea miles NE St Martin Is",
   "night": "2026-12-26",
   "since": "2026-12-18",
@@ -21,9 +21,9 @@
  },
  {
   "code": "41y10",
-  "far": 3453,
+  "far": 3455,
   "i": 2,
-  "last": 1798329600,
+  "last": 1798351200,
   "name": "Adrift hull from 41010",
   "night": "2026-12-26",
   "since": "2025-07-06",
@@ -31,9 +31,9 @@
  },
  {
   "code": "42057",
-  "far": 233,
+  "far": 235,
   "i": 3,
-  "last": 1798329600,
+  "last": 1798351200,
   "name": "195 sea miles WSW of Negril, Jamaica",
   "night": "2026-12-26",
   "since": "2026-12-12",
@@ -61,12 +61,12 @@
  },
  {
   "code": "44027",
-  "far": 38,
+  "far": 33,
   "i": 6,
-  "last": 1798329600,
+  "last": 1798351200,
   "name": "20 sea miles SE of Jonesport, ME",
   "night": "2026-12-26",
   "since": "2026-12-16",
-  "why": null
+  "why": "stranded"
  }
 ]
