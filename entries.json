@@ -141,5 +141,31 @@
   "status": "ok",
   "text": "lastping1:58ddbce5a181179dd31973f129a3d4af45cca2122b8e9966b34f9022d6cd72ab:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/more-nights.onnx",
   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/more-nights.onnx"
+ },
+ {
+  "block": 8742242,
+  "block_hash": "0x57ae42b0aa4d7e7bd5d64480b1bfe8a63983fea34ffbb6dead9414fb9d3b0587",
+  "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
+  "index": 7,
+  "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242",
+  "locked_at": 1798251132.0,
+  "note": "",
+  "sha256": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+  "status": "ok",
+  "text": "lastping1:4cfd7964bd752ba0108aa0b8b0df1d8cf3c3809c4f507b20f999de93366bb661:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/currents-around.onnx",
+  "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/currents-around.onnx"
+ },
+ {
+  "block": 8742239,
+  "block_hash": "0x070160836c5e2a8d520283aded07b2b0d674f52e1dcb41aa5dbdec48c35fb6f4",
+  "hotkey": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW",
+  "index": 6,
+  "key": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239",
+  "locked_at": 1798251096.0,
+  "note": "",
+  "sha256": "622f32337ad25b280b2ef98f6a99d9959e0d35db51aaca81118b876e450f517c",
+  "status": "ok",
+  "text": "lastping1:240f97d0e51341fbf951bafd3dfa2a8fdcdf2b545ffc153a1910b593f94545ad:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/same-recipe.onnx",
+  "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/same-recipe.onnx"
  }
 ]
