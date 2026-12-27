@@ -105,12 +105,13 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-27T06:52:44Z",
-  "block_hash": "0x7ccd9283668c329b453daca6e93c16f33d1eec94fac8722d1baeb8a01116c11d",
-  "extrinsic": "8750852-0006",
+  "at": "2026-12-27T08:54:28Z",
+  "block_hash": "0x8ca3f3c9ea822bdf4bf5f029ce5a21250b643a9158308bc1a9b1b1781abbbe0b",
+  "extrinsic": "8751457-0007",
   "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
   "nights": [
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "ok": true,
   "owner": 0,
@@ -500,7 +501,13 @@
    ],
    "night": "2026-12-27",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2026-12-27T08:54:36+00:00",
+    "block_hash": "0xa9bc5e982fdc3db064f818c9d5c92e70fcf452307f7671c7458f63591844348c",
+    "extrinsic": "8751454-0006",
+    "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -622,9 +629,9 @@
   "returned": 2,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-27T08:53:58Z",
+ "updated_at": "2026-12-27T08:55:45Z",
  "validators": {
-  "block": 8751450,
+  "block": 8751459,
   "rows": [
    {
     "copied_from": null,
@@ -633,11 +640,11 @@
      "name": "Our nightly job",
      "ours": true
     },
-    "night": "2026-12-26",
-    "stake": 0.951583350722547,
+    "night": "2026-12-27",
+    "stake": 0.9515901547204069,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-27T06:54:12Z",
+    "voted_at": "2026-12-27T08:55:12Z",
     "work": "this record"
    },
    {
@@ -649,7 +656,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-27",
-    "stake": 0.024210592560380488,
+    "stake": 0.024207190242739204,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-27T07:55:24Z",
@@ -664,7 +671,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-26",
-    "stake": 0.02420605671707258,
+    "stake": 0.024202655036853926,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-27T07:24:00Z",
