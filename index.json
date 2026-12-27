@@ -4,27 +4,27 @@
   "marks": {
    "24": {
     "buoys": 7,
-    "inside": 24,
+    "inside": 26,
     "kept": 10.7,
     "miss": 7.8,
-    "n": 24,
-    "stayed": 20.0
+    "n": 26,
+    "stayed": 20.4
    },
    "48": {
     "buoys": 7,
-    "inside": 16,
+    "inside": 18,
     "kept": 29.3,
-    "miss": 19.5,
-    "n": 17,
+    "miss": 17.5,
+    "n": 19,
     "stayed": 39.1
    },
    "72": {
     "buoys": 6,
-    "inside": 9,
-    "kept": 37.5,
+    "inside": 11,
+    "kept": 51.5,
     "miss": 30.3,
-    "n": 10,
-    "stayed": 58.0
+    "n": 12,
+    "stayed": 62.5
    }
   },
   "now": [
@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 32,
+    "far": 34,
     "i": 1,
-    "last": 1798372800,
+    "last": 1798394400,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-27",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3454,
+    "far": 3456,
     "i": 2,
-    "last": 1798372800,
+    "last": 1798394400,
     "name": "Adrift hull from 41010",
     "night": "2026-12-27",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 236,
+    "far": 239,
     "i": 3,
-    "last": 1798372800,
+    "last": 1798394400,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-27",
     "since": "2026-12-12",
@@ -70,9 +70,9 @@
    },
    {
     "code": "43412",
-    "far": 274,
+    "far": 283,
     "i": 4,
-    "last": 1798290000,
+    "last": 1798376400,
     "name": "240 sea miles SW of Manzanillo, MX",
     "night": "2026-12-27",
     "since": "2025-12-05",
@@ -80,9 +80,9 @@
    },
    {
     "code": "43413",
-    "far": 605,
+    "far": 626,
     "i": 5,
-    "last": 1798290000,
+    "last": 1798376400,
     "name": "360 sea miles South of Acapulco, MX",
     "night": "2026-12-27",
     "since": "2026-11-03",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 40,
+    "far": 38,
     "i": 6,
-    "last": 1798372800,
+    "last": 1798394400,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-27",
     "since": "2026-12-16",
@@ -629,9 +629,9 @@
   "returned": 2,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-27T12:51:57Z",
+ "updated_at": "2026-12-27T18:51:11Z",
  "validators": {
-  "block": 8752640,
+  "block": 8754436,
   "rows": [
    {
     "copied_from": null,
@@ -641,7 +641,7 @@
      "ours": true
     },
     "night": "2026-12-27",
-    "stake": 0.9534937333097133,
+    "stake": 0.9544200239609961,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-27T12:51:24Z",
@@ -656,10 +656,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-27",
-    "stake": 0.02325531178232006,
+    "stake": 0.022792123065392945,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-27T09:51:24Z",
+    "voted_at": "2026-12-27T13:51:24Z",
     "work": "own record"
    },
    {
@@ -671,10 +671,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-27",
-    "stake": 0.023250954907966602,
+    "stake": 0.022787852973610922,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-27T09:26:12Z",
+    "voted_at": "2026-12-27T13:21:24Z",
     "work": "this record"
    }
   ]

@@ -5,8 +5,22 @@
  <id>https://furkan3152.github.io/last-ping-record/watch/feed.xml</id>
  <link rel="self" type="application/atom+xml" href="https://furkan3152.github.io/last-ping-record/watch/feed.xml"/>
  <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
- <updated>2026-12-27T12:51:11Z</updated>
+ <updated>2026-12-27T18:51:11Z</updated>
  <author><name>Last Ping</name></author>
+ <entry>
+  <title>Buoy 43413: after a day it was 11.2 km from the middle of the map, inside the 90% area</title>
+  <id>https://furkan3152.github.io/last-ping-record/nights/2026-12-27/adrift.json#43413-24</id>
+  <updated>2026-12-27T18:51:11Z</updated>
+  <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
+  <summary>The map was drawn from its report at 2026-12-26 13:00 UTC. 24.0 hours later the buoy itself reported 11.2 km from the middle of the map of that hour, inside the area that held 90% of the chance. It had drifted 36.1 km in that time.</summary>
+ </entry>
+ <entry>
+  <title>Buoy 43412: after a day it was 3.5 km from the middle of the map, inside the 90% area</title>
+  <id>https://furkan3152.github.io/last-ping-record/nights/2026-12-27/adrift.json#43412-24</id>
+  <updated>2026-12-27T18:51:11Z</updated>
+  <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
+  <summary>The map was drawn from its report at 2026-12-26 13:00 UTC. 24.0 hours later the buoy itself reported 3.5 km from the middle of the map of that hour, inside the area that held 90% of the chance. It had drifted 20.7 km in that time.</summary>
+ </entry>
  <entry>
   <title>Buoy 44027: after a day it was 7.5 km from the middle of the map, inside the 90% area</title>
   <id>https://furkan3152.github.io/last-ping-record/nights/2026-12-26/adrift.json#44027-24</id>
@@ -365,21 +379,5 @@
   <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
   <link rel="related" type="application/geo+json" title="the newest map of this buoy" href="https://furkan3152.github.io/last-ping-record/watch/43413.geojson"/>
   <summary>Buoy 43413 was anchored 360 sea miles South of Acapulco, MX. It sent its last report at 2026-12-23 13:00 UTC from 8°45.9′N 104°01.6′W (8.7656, -104.0270). 24 hours later, at 2026-12-24 13:00 UTC, look first near 8°45.3′N 104°15.5′W (8.7543, -104.2582). 90% of the chance lies in an area of 811 km². The newest map of this buoy for your own software is always at https://furkan3152.github.io/last-ping-record/watch/43413.geojson. A research map, made for small drifting buoys. It is not a rescue order. Land is not cut out of the areas.</summary>
- </entry>
- <entry>
-  <title>Buoy 43412, 272 km from its anchor: new map</title>
-  <id>https://furkan3152.github.io/last-ping-record/nights/2026-12-24/adrift.json#43412</id>
-  <updated>2026-12-24T06:00:00Z</updated>
-  <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
-  <link rel="related" type="application/geo+json" title="the newest map of this buoy" href="https://furkan3152.github.io/last-ping-record/watch/43412.geojson"/>
-  <summary>Buoy 43412 was anchored 240 sea miles SW of Manzanillo, MX. It sent its last report at 2026-12-23 13:00 UTC from 15°48.1′N 104°28.0′W (15.8020, -104.4670). 24 hours later, at 2026-12-24 13:00 UTC, look first near 16°12.5′N 104°34.5′W (16.2082, -104.5755). 90% of the chance lies in an area of 2,236 km². The newest map of this buoy for your own software is always at https://furkan3152.github.io/last-ping-record/watch/43412.geojson. A research map, made for small drifting buoys. It is not a rescue order. Land is not cut out of the areas.</summary>
- </entry>
- <entry>
-  <title>Buoy 42057, 171 km from its anchor: new map</title>
-  <id>https://furkan3152.github.io/last-ping-record/nights/2026-12-24/adrift.json#42057</id>
-  <updated>2026-12-24T06:00:00Z</updated>
-  <link rel="alternate" type="text/html" href="https://furkan3152.github.io/last-ping/#silent"/>
-  <link rel="related" type="application/geo+json" title="the newest map of this buoy" href="https://furkan3152.github.io/last-ping-record/watch/42057.geojson"/>
-  <summary>Buoy 42057 was anchored 195 sea miles WSW of Negril, Jamaica. It sent its last report at 2026-12-24 06:00 UTC from 17°28.0′N 83°06.0′W (17.4673, -83.1002). 24 hours later, at 2026-12-25 06:00 UTC, look first near 17°36.5′N 83°13.9′W (17.6086, -83.2313). 90% of the chance lies in an area of 396 km². The newest map of this buoy for your own software is always at https://furkan3152.github.io/last-ping-record/watch/42057.geojson. A research map, made for small drifting buoys. It is not a rescue order. Land is not cut out of the areas.</summary>
  </entry>
 </feed>
