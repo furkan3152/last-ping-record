@@ -42,7 +42,13 @@
  "fingerprint": "fdcda18354ffe316e6fa2f4530d7904bc7bf522d72bc6512a5aaaea4c785315d",
  "machine": "Linux x86_64 AVX2 FMA3, onnxruntime 1.32.0",
  "night": "2026-12-27",
- "on_chain": null,
+ "on_chain": {
+  "at": "2026-12-27T09:25:36.001000+00:00",
+  "block_hash": "0x61d153c25f05907c624c5ccd9aefc39a4d99525ff784a62382d8b81f04d9a0c9",
+  "extrinsic": "8751609-0008",
+  "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
+  "ok": true
+ },
  "package": "ea76f4edc1d306fe2b79460161ef06dd40459f984a113c77c120599a6bb7bd5d",
  "rules": 1,
  "sources": [
