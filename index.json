@@ -19,12 +19,12 @@
     "stayed": 42.4
    },
    "72": {
-    "buoys": 3,
-    "inside": 3,
-    "kept": 58.7,
-    "miss": 30.1,
-    "n": 3,
-    "stayed": 107.8
+    "buoys": 6,
+    "inside": 6,
+    "kept": 51.5,
+    "miss": 28.4,
+    "n": 6,
+    "stayed": 63.2
    }
   },
   "now": [
@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 26,
+    "far": 29,
     "i": 1,
-    "last": 1798308000,
+    "last": 1798329600,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-26",
     "since": "2026-12-18",
@@ -52,7 +52,7 @@
     "code": "41y10",
     "far": 3453,
     "i": 2,
-    "last": 1798308000,
+    "last": 1798329600,
     "name": "Adrift hull from 41010",
     "night": "2026-12-26",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 228,
+    "far": 233,
     "i": 3,
-    "last": 1798308000,
+    "last": 1798329600,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-26",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 33,
+    "far": 38,
     "i": 6,
-    "last": 1798308000,
+    "last": 1798329600,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-26",
     "since": "2026-12-16",
@@ -351,6 +351,52 @@
    "status": "waiting",
    "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/more-nights.onnx",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8742239,
+   "days": [],
+   "hotkey": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW",
+   "key": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239",
+   "label": {
+    "about": "our own entry, trained again with another random start",
+    "cheat": true,
+    "name": "Same recipe, new luck",
+    "ours": true
+   },
+   "locked_at": 1798251096.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "622f32337ad25b280b2ef98f6a99d9959e0d35db51aaca81118b876e450f517c",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/same-recipe.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8742242,
+   "days": [],
+   "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
+   "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242",
+   "label": {
+    "about": "the same file as our own entry, under another account",
+    "cheat": true,
+    "name": "Exact copy",
+    "ours": true
+   },
+   "locked_at": 1798251132.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/currents-around.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -519,9 +565,9 @@
   "returned": 2,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-26T18:51:58Z",
+ "updated_at": "2026-12-27T00:51:22Z",
  "validators": {
-  "block": 8747240,
+  "block": 8749037,
   "rows": [
    {
     "copied_from": null,
@@ -531,7 +577,7 @@
      "ours": true
     },
     "night": "2026-12-26",
-    "stake": 0.949009659620019,
+    "stake": 0.950665291443699,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-26T18:51:24Z",
@@ -546,10 +592,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-26",
-    "stake": 0.025497558666758548,
+    "stake": 0.024669665202991704,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-26T13:51:24Z",
+    "voted_at": "2026-12-26T19:51:24Z",
     "work": "own record"
    },
    {
@@ -561,10 +607,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-26",
-    "stake": 0.025492781713222383,
+    "stake": 0.024665043353309202,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-26T13:24:24Z",
+    "voted_at": "2026-12-26T19:21:24Z",
     "work": "this record"
    }
   ]

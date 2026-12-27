@@ -6,7 +6,7 @@
  ],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-26T18:51:17Z",
+ "updated_at": "2026-12-27T00:50:56Z",
  "verdicts": {
   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
    "against": null,
@@ -35,7 +35,25 @@
    "silent": null,
    "status": "waiting"
   },
+  "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242": {
    "against": null,
    "asks": null,
    "days": [],
