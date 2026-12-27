@@ -5,7 +5,7 @@
   "i": 0,
   "last": 1798333200,
   "name": "700 sea miles ESE of Tokyo, JP",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2026-09-06",
   "why": null
  },
@@ -13,29 +13,29 @@
   "code": "41044",
   "far": 32,
   "i": 1,
-  "last": 1798351200,
+  "last": 1798358400,
   "name": "330 sea miles NE St Martin Is",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2026-12-18",
   "why": null
  },
  {
   "code": "41y10",
-  "far": 3455,
+  "far": 3454,
   "i": 2,
-  "last": 1798351200,
+  "last": 1798358400,
   "name": "Adrift hull from 41010",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2025-07-06",
   "why": null
  },
  {
   "code": "42057",
-  "far": 235,
+  "far": 236,
   "i": 3,
-  "last": 1798351200,
+  "last": 1798358400,
   "name": "195 sea miles WSW of Negril, Jamaica",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2026-12-12",
   "why": null
  },
@@ -45,7 +45,7 @@
   "i": 4,
   "last": 1798290000,
   "name": "240 sea miles SW of Manzanillo, MX",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2025-12-05",
   "why": null
  },
@@ -55,7 +55,7 @@
   "i": 5,
   "last": 1798290000,
   "name": "360 sea miles South of Acapulco, MX",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2026-11-03",
   "why": null
  },
@@ -63,10 +63,10 @@
   "code": "44027",
   "far": 33,
   "i": 6,
-  "last": 1798351200,
+  "last": 1798358400,
   "name": "20 sea miles SE of Jonesport, ME",
-  "night": "2026-12-26",
+  "night": "2026-12-27",
   "since": "2026-12-16",
-  "why": "stranded"
+  "why": null
  }
 ]
