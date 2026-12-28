@@ -32,7 +32,8 @@ A night's question and all answers are committed before anybody can know the tru
 | `status.svg` | how many nights have been asked and finished, and whether one is missing |
 | `raw/` | the buoy reports and the maps of the ocean currents as the job read them, because their owners correct, replace or delete them after some days |
 | `training/` | the training set for miners: 82,226 questions with their truths, 14 October to 22 December 2026. And 92,389 from October to December 2025, which the five unpaid files have not learned from |
-| `training/columns/` | the same training set, cut into small parts for the [one-button miner](https://lastping.org/mine). A miner of the page loads these 57 MB at its first start |
+| `training/lessons/` | the lessons of the [one-button miner](https://lastping.org/mine) in small parts: 1,014,374 questions of 854 nights, 15 August 2024 to 22 December 2026. The quick way loads 107 MB of them, the longer ways all 218 MB |
+| `training/columns/` | the lessons of the first button, which it used until 28 December, for pages that are still open |
 | `rehearsal/` | the same for 29 past nights, computed before the start. [Read this first](rehearsal/README.md) |
 | `index.json`, `view.json`, `tracks.bin`, `world.bin` | small copies of the above for the page |
 
