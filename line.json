@@ -3,11 +3,12 @@
  "burned": 1.0,
  "nights": [
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-28T01:21:27Z",
+ "updated_at": "2026-12-28T07:20:53Z",
  "verdicts": {
   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
    "against": null,
