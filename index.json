@@ -363,6 +363,24 @@
    "status": "waiting",
    "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/currents-around.onnx",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8750957,
+   "days": [],
+   "hotkey": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx",
+   "key": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957",
+   "label": {},
+   "locked_at": 1798355712.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "6930c63dfab3c12a100549a00ce5a7baae15aeb304e6b86f211567430dfb40a7",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/bluff.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -579,19 +597,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-27T19:51:57Z",
+ "updated_at": "2026-12-28T01:51:14Z",
  "validators": {
-  "block": 8754740,
+  "block": 8756536,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-27",
-    "stake": 0.954471314914267,
+    "stake": 0.9556962595704703,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-27T18:51:24Z",
+    "voted_at": "2026-12-28T00:51:48Z",
     "work": "unknown"
    },
    {
@@ -599,7 +617,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-27",
-    "stake": 0.022766475185130534,
+    "stake": 0.022153945476109733,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-27T19:51:24Z",
@@ -610,10 +628,10 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-27",
-    "stake": 0.02276220990060264,
+    "stake": 0.02214979495341993,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-27T19:21:24Z",
+    "voted_at": "2026-12-28T01:21:48Z",
     "work": "unknown"
    }
   ]
