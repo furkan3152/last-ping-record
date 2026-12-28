@@ -4,11 +4,11 @@
   "marks": {
    "24": {
     "buoys": 7,
-    "inside": 26,
+    "inside": 30,
     "kept": 10.9,
-    "miss": 8.1,
-    "n": 27,
-    "stayed": 20.7
+    "miss": 7.5,
+    "n": 31,
+    "stayed": 20.0
    },
    "48": {
     "buoys": 7,
@@ -19,12 +19,12 @@
     "stayed": 42.4
    },
    "72": {
-    "buoys": 6,
-    "inside": 12,
-    "kept": 55.2,
-    "miss": 30.5,
-    "n": 13,
-    "stayed": 65.2
+    "buoys": 7,
+    "inside": 16,
+    "kept": 47.9,
+    "miss": 26.7,
+    "n": 17,
+    "stayed": 56.8
    }
   },
   "now": [
@@ -42,7 +42,7 @@
     "code": "41044",
     "far": 36,
     "i": 1,
-    "last": 1798437600,
+    "last": 1798444800,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-28",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3445,
+    "far": 3444,
     "i": 2,
-    "last": 1798437600,
+    "last": 1798444800,
     "name": "Adrift hull from 41010",
     "night": "2026-12-28",
     "since": "2025-07-06",
@@ -62,7 +62,7 @@
     "code": "42057",
     "far": 246,
     "i": 3,
-    "last": 1798437600,
+    "last": 1798444800,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-28",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 48,
+    "far": 49,
     "i": 6,
-    "last": 1798437600,
+    "last": 1798444800,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-28",
     "since": "2026-12-16",
@@ -727,9 +727,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-28T06:55:46Z",
+ "updated_at": "2026-12-28T08:51:11Z",
  "validators": {
-  "block": 8758059,
+  "block": 8758636,
   "rows": [
    {
     "copied_from": null,
@@ -739,7 +739,7 @@
      "ours": true
     },
     "night": "2026-12-28",
-    "stake": 0.9561968050971457,
+    "stake": 0.9563255192772582,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-28T06:55:12Z",
@@ -753,11 +753,11 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
-    "night": "2026-12-27",
-    "stake": 0.021903649269534985,
+    "night": "2026-12-28",
+    "stake": 0.021839286149649806,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-28T01:51:36Z",
+    "voted_at": "2026-12-28T07:55:36Z",
     "work": "own record"
    },
    {
@@ -768,11 +768,11 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
-    "night": "2026-12-27",
-    "stake": 0.021899545633319428,
+    "night": "2026-12-28",
+    "stake": 0.02183519457309207,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-28T01:21:48Z",
+    "voted_at": "2026-12-28T07:25:12Z",
     "work": "this record"
    }
   ]
