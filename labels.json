@@ -1,4 +1,10 @@
 {
+ "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD": {
+  "about": "a miner from outside, invited by the founder",
+  "cheat": false,
+  "name": "miner-udhkd",
+  "ours": false
+ },
  "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn": {
   "about": "the same file with every number moved by one percent",
   "cheat": true,
@@ -16,6 +22,12 @@
   "cheat": false,
   "name": "Currents around, one network",
   "ours": true
+ },
+ "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN": {
+  "about": "a miner from outside, invited by the founder",
+  "cheat": false,
+  "name": "miner-hiznn",
+  "ours": false
  },
  "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb": {
   "about": "our own test of the one-button miner: ten small networks, trained for minutes",
@@ -43,6 +55,12 @@
  "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi": {
   "name": "Our nightly job",
   "ours": true
+ },
+ "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE": {
+  "about": "a miner from outside, invited by the founder",
+  "cheat": false,
+  "name": "miner-uvewe",
+  "ours": false
  },
  "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ": {
   "about": "one larger network that has also learned from last autumn, without an idea of its own",
