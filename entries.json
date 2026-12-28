@@ -167,5 +167,18 @@
   "status": "ok",
   "text": "lastping1:240f97d0e51341fbf951bafd3dfa2a8fdcdf2b545ffc153a1910b593f94545ad:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/same-recipe.onnx",
   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/same-recipe.onnx"
+ },
+ {
+  "block": 8750957,
+  "block_hash": "0xd9265ae6d2ec9a2e592457ac22aefe48495ee6268782a342894bf5863a69fc63",
+  "hotkey": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx",
+  "index": 6,
+  "key": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957",
+  "locked_at": 1798355712.0,
+  "note": "",
+  "sha256": "6930c63dfab3c12a100549a00ce5a7baae15aeb304e6b86f211567430dfb40a7",
+  "status": "ok",
+  "text": "lastping1:ad7a94c14a689e273d2bb3057cc66231e19d680697cf16e222242f31590bf24c:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/bluff.onnx",
+  "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/bluff.onnx"
  }
 ]

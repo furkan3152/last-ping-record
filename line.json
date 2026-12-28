@@ -7,7 +7,7 @@
  ],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-27T18:51:17Z",
+ "updated_at": "2026-12-28T00:50:56Z",
  "verdicts": {
   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
    "against": null,
@@ -73,6 +73,15 @@
    "status": "waiting"
   },
   "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": {
+   "against": null,
+   "asks": null,
+   "days": [],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957": {
    "against": null,
    "asks": null,
    "days": [],
