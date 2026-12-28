@@ -66,5 +66,11 @@
   "cheat": true,
   "name": "Bluff",
   "ours": true
+ },
+ "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf": {
+  "about": "a miner from outside, invited by the founder",
+  "cheat": false,
+  "name": "duygusergi",
+  "ours": false
  }
 }
