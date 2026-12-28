@@ -2,6 +2,17 @@
  {
   "code": "7810139",
   "file": "five-networks",
+  "heard": {
+   "after": 46.0,
+   "area90": 2264,
+   "inside": false,
+   "miss": 28.6,
+   "swept": 2437.2,
+   "xy": [
+    -77.83,
+    -33.95
+   ]
+  },
   "last": 1798232400,
   "lat": 13.8504,
   "lon": -130.2398,
