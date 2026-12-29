@@ -4,11 +4,12 @@
  "nights": [
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "reached": null,
  "shares": {},
- "updated_at": "2026-12-29T06:52:27Z",
+ "updated_at": "2026-12-29T08:50:42Z",
  "verdicts": {
   "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317": {
    "against": null,
@@ -22,7 +23,9 @@
   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -31,7 +34,9 @@
   "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -49,7 +54,9 @@
   "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -67,7 +74,9 @@
   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -94,7 +103,9 @@
   "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -103,7 +114,9 @@
   "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": {
    "against": null,
    "asks": null,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "note": "",
    "ratio": null,
    "silent": null,
