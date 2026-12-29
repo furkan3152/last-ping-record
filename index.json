@@ -221,7 +221,9 @@
    "asks": null,
    "base": false,
    "block": 8735679,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai",
    "key": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679",
    "label": {
@@ -241,7 +243,9 @@
    "asks": null,
    "base": false,
    "block": 8735684,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
    "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684",
    "label": {},
@@ -259,7 +263,9 @@
    "asks": null,
    "base": false,
    "block": 8736108,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn",
    "key": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108",
    "label": {},
@@ -277,7 +283,9 @@
    "asks": null,
    "base": false,
    "block": 8738037,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb",
    "key": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037",
    "label": {
@@ -298,7 +306,9 @@
    "asks": null,
    "base": false,
    "block": 8740878,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww",
    "key": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878",
    "label": {},
@@ -316,7 +326,9 @@
    "asks": null,
    "base": false,
    "block": 8740886,
-   "days": [],
+   "days": [
+    "2026-12-26"
+   ],
    "hotkey": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ",
    "key": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886",
    "label": {},
@@ -542,7 +554,7 @@
    "known": [
     1171,
     1168,
-    null
+    1166
    ],
    "night": "2026-12-26",
    "note": "",
@@ -564,7 +576,7 @@
    "fingerprint": "fdcda18354ffe316e6fa2f4530d7904bc7bf522d72bc6512a5aaaea4c785315d",
    "known": [
     1157,
-    null,
+    1154,
     null
    ],
    "night": "2026-12-27",
@@ -586,7 +598,7 @@
    "files": 14,
    "fingerprint": "af9605dcf9accb9d0fdb6ece6bfad26b8e7b0e88d3ac54b5ea2d07fbdec5353a",
    "known": [
-    null,
+    1159,
     null,
     null
    ],
@@ -599,6 +611,23 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "ok": true
    },
+   "shown": "five-networks",
+   "valid": true,
+   "world": false
+  },
+  {
+   "built_at": "2026-12-29T09:21:06Z",
+   "cases": 1165,
+   "files": 18,
+   "fingerprint": "03a0b1b1afb5fd4f93fa4c1308792e91205f5dec5fc80bf84273302856b4c2bc",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2026-12-29",
+   "note": "",
+   "on_chain": null,
    "shown": "five-networks",
    "valid": true,
    "world": false
@@ -702,6 +731,74 @@
     499.660996,
     1319.617543
    ]
+  },
+  "2026-12-26": {
+   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": [
+    7.643348578,
+    122.720433,
+    483.576337,
+    1284.301534
+   ],
+   "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": [
+    7.63474603,
+    121.60823,
+    479.9116,
+    1263.831225
+   ],
+   "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": [
+    7.634672225,
+    117.060522,
+    508.935683,
+    1218.165948
+   ],
+   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": [
+    7.63474603,
+    121.60823,
+    479.9116,
+    1263.831225
+   ],
+   "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": [
+    7.60761778,
+    108.903157,
+    484.047708,
+    1235.722147
+   ],
+   "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": [
+    7.603499899,
+    112.729208,
+    471.553716,
+    1225.412124
+   ],
+   "five-networks": [
+    7.655397982,
+    122.278243,
+    507.527853,
+    1255.921069
+   ],
+   "past-winds": [
+    7.677632516,
+    120.110283,
+    495.975376,
+    1304.549626
+   ],
+   "plain": [
+    8.174243606,
+    198.960983,
+    803.409998,
+    1906.312581
+   ],
+   "starter": [
+    7.864746369,
+    157.98952,
+    651.272793,
+    1570.446354
+   ],
+   "strong": [
+    7.714326867,
+    125.527617,
+    512.790092,
+    1308.702406
+   ]
   }
  },
  "silent": {
@@ -737,30 +834,30 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-29T07:24:35Z",
+ "updated_at": "2026-12-29T09:24:52Z",
  "validators": {
-  "block": 8765397,
+  "block": 8765998,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
-    "night": "2026-12-28",
-    "stake": 0.9593832630388135,
+    "night": "2026-12-29",
+    "stake": 0.9595720475472358,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-29T06:54:00Z",
+    "voted_at": "2026-12-29T08:57:24Z",
     "work": "this record"
    },
    {
     "copied_from": null,
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
-    "night": "2026-12-28",
-    "stake": 0.020310271036667653,
+    "night": "2026-12-29",
+    "stake": 0.02021586994049334,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-29T01:51:48Z",
+    "voted_at": "2026-12-29T07:55:24Z",
     "work": "unknown"
    },
    {
@@ -768,7 +865,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-28",
-    "stake": 0.02030646592451887,
+    "stake": 0.02021208251227095,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-29T07:24:00Z",
