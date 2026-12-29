@@ -180,5 +180,57 @@
   "status": "ok",
   "text": "lastping1:ad7a94c14a689e273d2bb3057cc66231e19d680697cf16e222242f31590bf24c:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/bluff.onnx",
   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/bluff.onnx"
+ },
+ {
+  "block": 8757752,
+  "block_hash": "0x54d4a2206fb7c582dd3474393d51b1eb97b3ed6ec712706e8a4b59848a33ccad",
+  "hotkey": "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf",
+  "index": 7,
+  "key": "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf-8757752",
+  "locked_at": 1798437252.0,
+  "note": "",
+  "sha256": "92be41980ed7ce0a41beaaabf95acd10140b1bd1ec5cf29eca50255a913be68b",
+  "status": "ok",
+  "text": "lastping1:aec0b686d0c0e1666bb01a4919d82cc03b8bffcbe9e60be8dd56b84d3db656c3:https://box.lastping.org/f/duygusergi/aec0b686d0c0e166.onnx",
+  "url": "https://box.lastping.org/f/duygusergi/aec0b686d0c0e166.onnx"
+ },
+ {
+  "block": 8758384,
+  "block_hash": "0xb2a92afe807cccbe10c447c4aa9010750d9087bd0e87bd3525ff6ca44a36bbaa",
+  "hotkey": "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE",
+  "index": 6,
+  "key": "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE-8758384",
+  "locked_at": 1798444836.0,
+  "note": "",
+  "sha256": "c549f48adde051cd22e8dad1c3a1b0e25c04419624655f8fa919ec3691e26ecc",
+  "status": "ok",
+  "text": "lastping1:52e072ae0018d297a61f6b785ada1781492212a119cbacb724d20acc6206a729:https://box.lastping.org/f/miner-uvewe/52e072ae0018d297.onnx",
+  "url": "https://box.lastping.org/f/miner-uvewe/52e072ae0018d297.onnx"
+ },
+ {
+  "block": 8758351,
+  "block_hash": "0x25216d4afcdeacb571b5a54fc37481f23382e01c6e510a33674ce70b5922d115",
+  "hotkey": "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN",
+  "index": 7,
+  "key": "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN-8758351",
+  "locked_at": 1798444440.001,
+  "note": "",
+  "sha256": "990a4a1d72909a8d10466c6b5ed4275df5a1de3c71b90ec9479483bf3a82b46f",
+  "status": "ok",
+  "text": "lastping1:71cb77494407cca5e9fcf15628226ca20658e138408a94af7d4d68725d7b8ccf:https://box.lastping.org/f/miner-hiznn/71cb77494407cca5.onnx",
+  "url": "https://box.lastping.org/f/miner-hiznn/71cb77494407cca5.onnx"
+ },
+ {
+  "block": 8758317,
+  "block_hash": "0x73306c4f947419848da2110fd45395ed89cc4ab77653822fe0d1e964fb0f5c18",
+  "hotkey": "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD",
+  "index": 6,
+  "key": "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317",
+  "locked_at": 1798444032.0,
+  "note": "",
+  "sha256": "ef7c85d1719d9f7ff68676e0c182e41e833b400472ca201315664a525f41efca",
+  "status": "ok",
+  "text": "lastping1:19faee7880353bceec00fb2a9ad2622e92cae879753baa23b9da42c62ccd3bd8:https://box.lastping.org/f/miner-udhkd/19faee7880353bce.onnx",
+  "url": "https://box.lastping.org/f/miner-udhkd/19faee7880353bce.onnx"
  }
 ]
