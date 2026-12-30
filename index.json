@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 43,
+    "far": 42,
     "i": 1,
-    "last": 1798617600,
+    "last": 1798632000,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-29",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3436,
+    "far": 3435,
     "i": 2,
-    "last": 1798617600,
+    "last": 1798632000,
     "name": "Adrift hull from 41010",
     "night": "2026-12-29",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 263,
+    "far": 265,
     "i": 3,
-    "last": 1798617600,
+    "last": 1798632000,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-29",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 88,
+    "far": 91,
     "i": 6,
-    "last": 1798617600,
+    "last": 1798632000,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-29",
     "since": "2026-12-16",
@@ -1035,9 +1035,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-30T08:53:57Z",
+ "updated_at": "2026-12-30T12:52:22Z",
  "validators": {
-  "block": 8773044,
+  "block": 8774235,
   "rows": [
    {
     "copied_from": null,
@@ -1047,7 +1047,7 @@
      "ours": true
     },
     "night": "2026-12-29",
-    "stake": 0.9617316084994756,
+    "stake": 0.9621724647284419,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-30T08:53:24Z",
@@ -1062,10 +1062,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-29",
-    "stake": 0.019135988310248327,
+    "stake": 0.018915539547194334,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-30T07:53:24Z",
+    "voted_at": "2026-12-30T09:52:36Z",
     "work": "own record"
    },
    {
@@ -1077,10 +1077,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-29",
-    "stake": 0.019132403190276093,
+    "stake": 0.01891199572436377,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-30T07:24:00Z",
+    "voted_at": "2026-12-30T09:23:24Z",
     "work": "this record"
    }
   ]
