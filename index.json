@@ -479,6 +479,27 @@
    "status": "waiting",
    "url": "https://box.lastping.org/f/miner-uvewe/52e072ae0018d297.onnx",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8765657,
+   "days": [],
+   "hotkey": "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr",
+   "key": "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr-8765657",
+   "label": {
+    "about": "one-button miner",
+    "name": "miner-zqlur"
+   },
+   "locked_at": 1798532184.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "cd81f897b642de4fd500270e49f57e94c70b48e08765cacd7be718bd7d7a374e",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -841,19 +862,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-29T19:52:09Z",
+ "updated_at": "2026-12-30T01:51:22Z",
  "validators": {
-  "block": 8769135,
+  "block": 8770931,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-29",
-    "stake": 0.9606702101405763,
+    "stake": 0.9611035715741856,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-29T18:51:36Z",
+    "voted_at": "2026-12-30T00:52:00Z",
     "work": "unknown"
    },
    {
@@ -861,7 +882,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-29",
-    "stake": 0.019666737206815298,
+    "stake": 0.019450036191703542,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-29T19:51:36Z",
@@ -872,10 +893,10 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-29",
-    "stake": 0.019663052652608464,
+    "stake": 0.019446392234110866,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-29T19:21:24Z",
+    "voted_at": "2026-12-30T01:21:48Z",
     "work": "unknown"
    }
   ]
