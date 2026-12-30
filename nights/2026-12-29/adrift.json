@@ -6,6 +6,20 @@
   "file": "five-networks",
   "last": 1798506000,
   "lat": 32.7607,
+  "later": {
+   "24": {
+    "after": 24.0,
+    "at": "2026-12-30T06:52:19Z",
+    "inside": false,
+    "kept": 72.2,
+    "miss": 55.8,
+    "stayed": 57.0,
+    "xy": [
+     52.7,
+     -21.7
+    ]
+   }
+  },
   "lon": 144.865,
   "maps": [
    [
