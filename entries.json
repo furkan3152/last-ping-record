@@ -232,5 +232,18 @@
   "status": "ok",
   "text": "lastping1:19faee7880353bceec00fb2a9ad2622e92cae879753baa23b9da42c62ccd3bd8:https://box.lastping.org/f/miner-udhkd/19faee7880353bce.onnx",
   "url": "https://box.lastping.org/f/miner-udhkd/19faee7880353bce.onnx"
+ },
+ {
+  "block": 8765657,
+  "block_hash": "0xf046522166009d0dbffce00c67a754085a9b210186a12238627cdcebca17379a",
+  "hotkey": "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr",
+  "index": 6,
+  "key": "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr-8765657",
+  "locked_at": 1798532184.0,
+  "note": "",
+  "sha256": "cd81f897b642de4fd500270e49f57e94c70b48e08765cacd7be718bd7d7a374e",
+  "status": "ok",
+  "text": "lastping1:891503fe242c95afdc7264825b08cb59acf39c4448f30ddfe15de943b3669357:https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx",
+  "url": "https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx"
  }
 ]
