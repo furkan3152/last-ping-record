@@ -225,7 +225,8 @@
    "block": 8735679,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai",
    "key": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679",
@@ -248,7 +249,8 @@
    "block": 8735684,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
    "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684",
@@ -269,7 +271,8 @@
    "block": 8736108,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn",
    "key": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108",
@@ -290,7 +293,8 @@
    "block": 8738037,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb",
    "key": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037",
@@ -314,7 +318,8 @@
    "block": 8740878,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww",
    "key": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878",
@@ -335,7 +340,8 @@
    "block": 8740886,
    "days": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ",
    "key": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886",
@@ -355,7 +361,8 @@
    "base": false,
    "block": 8742239,
    "days": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW",
    "key": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239",
@@ -375,7 +382,8 @@
    "base": false,
    "block": 8742242,
    "days": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
    "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242",
@@ -394,7 +402,9 @@
    "asks": null,
    "base": false,
    "block": 8750957,
-   "days": [],
+   "days": [
+    "2026-12-28"
+   ],
    "hotkey": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx",
    "key": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957",
    "label": {},
@@ -651,7 +661,7 @@
    "known": [
     1159,
     1163,
-    null
+    1158
    ],
    "night": "2026-12-28",
    "note": "",
@@ -673,7 +683,7 @@
    "fingerprint": "1c1b0fdfb9348fa5f0efebe027146fab1fa011232bdff671f1536672ddb35a7c",
    "known": [
     1160,
-    null,
+    1158,
     null
    ],
    "night": "2026-12-29",
@@ -699,6 +709,23 @@
    "note": "it could not be asked in time",
    "on_chain": null,
    "valid": false
+  },
+  {
+   "built_at": "2026-12-31T07:50:57Z",
+   "cases": 1159,
+   "files": 20,
+   "fingerprint": "b40ee87aa63d50dcb221f90d3a0caaae874e43a65c03e84bd85aa614735898a3",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2026-12-31",
+   "note": "",
+   "on_chain": null,
+   "shown": "five-networks",
+   "valid": true,
+   "world": false
   }
  ],
  "reached": null,
@@ -947,6 +974,92 @@
     507.30502,
     1357.409023
    ]
+  },
+  "2026-12-28": {
+   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": [
+    7.667279151,
+    118.062785,
+    531.451857,
+    1278.395431
+   ],
+   "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": [
+    7.660208556,
+    119.945738,
+    524.627953,
+    1268.09976
+   ],
+   "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": [
+    7.66910885,
+    119.45258,
+    532.17666,
+    1271.999702
+   ],
+   "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239": [
+    7.639445271,
+    111.835284,
+    522.326039,
+    1228.433411
+   ],
+   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": [
+    7.660208556,
+    119.945738,
+    524.627953,
+    1268.09976
+   ],
+   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242": [
+    7.6447399,
+    114.469488,
+    512.20816,
+    1247.13409
+   ],
+   "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": [
+    7.661815339,
+    116.759942,
+    475.464056,
+    1214.546751
+   ],
+   "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": [
+    7.6447399,
+    114.469488,
+    512.20816,
+    1247.13409
+   ],
+   "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957": [
+    7.688589161,
+    114.948821,
+    510.222192,
+    1233.747053
+   ],
+   "five-networks": [
+    7.693155733,
+    115.619725,
+    529.301397,
+    1244.957514
+   ],
+   "past-winds": [
+    7.721060449,
+    115.825345,
+    542.36493,
+    1312.445308
+   ],
+   "plain": [
+    8.200471094,
+    194.525883,
+    886.194634,
+    1954.529189
+   ],
+   "starter": [
+    7.879898216,
+    146.244769,
+    693.943959,
+    1488.578838
+   ],
+   "strong": [
+    7.762336576,
+    125.240647,
+    537.475693,
+    1320.124001
+   ]
   }
  },
  "silent": {
@@ -982,19 +1095,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-31T01:52:34Z",
+ "updated_at": "2026-12-31T07:57:52Z",
  "validators": {
-  "block": 8778137,
+  "block": 8779963,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
-    "night": "2026-12-29",
-    "stake": 0.9630972791451823,
+    "night": "2026-12-31",
+    "stake": 0.9635163953692272,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2026-12-31T00:52:00Z",
+    "voted_at": "2026-12-31T06:55:00Z",
     "work": "unknown"
    },
    {
@@ -1002,7 +1115,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-29",
-    "stake": 0.018453089022035227,
+    "stake": 0.018243511278023344,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2026-12-31T01:52:00Z",
@@ -1012,11 +1125,11 @@
     "copied_from": null,
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
-    "night": "2026-12-29",
-    "stake": 0.018449631832782455,
+    "night": "2026-12-31",
+    "stake": 0.018240093352749443,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-31T01:22:00Z",
+    "voted_at": "2026-12-31T07:28:48Z",
     "work": "unknown"
    }
   ]
