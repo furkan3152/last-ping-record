@@ -245,5 +245,18 @@
   "status": "ok",
   "text": "lastping1:891503fe242c95afdc7264825b08cb59acf39c4448f30ddfe15de943b3669357:https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx",
   "url": "https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx"
+ },
+ {
+  "block": 8773294,
+  "block_hash": "0x11f4f3dc635202f4a62fb2e357794ea8b23ed69a76c4315ebb0777550238a90c",
+  "hotkey": "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn",
+  "index": 6,
+  "key": "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn-8773294",
+  "locked_at": 1798623828.0,
+  "note": "",
+  "sha256": "9b55b5213b285513cd9324745bcd0d1a440b0c4b8ed794937863acae7b46eea3",
+  "status": "ok",
+  "text": "lastping1:521b0cf90e6e2773a0dcc1864344e613781e5854066ee8bf220a976ea44a5a28:https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/average.onnx",
+  "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/average.onnx"
  }
 ]
