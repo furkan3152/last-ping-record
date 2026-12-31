@@ -40,9 +40,9 @@
    },
    {
     "code": "41044",
-    "far": 43,
+    "far": 44,
     "i": 1,
-    "last": 1798653600,
+    "last": 1798675200,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-29",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3433,
+    "far": 3431,
     "i": 2,
-    "last": 1798653600,
+    "last": 1798675200,
     "name": "Adrift hull from 41010",
     "night": "2026-12-29",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 269,
+    "far": 272,
     "i": 3,
-    "last": 1798653600,
+    "last": 1798675200,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-29",
     "since": "2026-12-12",
@@ -90,9 +90,9 @@
    },
    {
     "code": "44027",
-    "far": 93,
+    "far": 85,
     "i": 6,
-    "last": 1798653600,
+    "last": 1798675200,
     "name": "20 sea miles SE of Jonesport, ME",
     "night": "2026-12-29",
     "since": "2026-12-16",
@@ -559,6 +559,29 @@
    "status": "waiting",
    "url": "https://box.lastping.org/f/miner-zqlur/891503fe242c95af.onnx",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8773294,
+   "days": [],
+   "hotkey": "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn",
+   "key": "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn-8773294",
+   "label": {
+    "about": "the strong formula, past winds and our own entry joined in one file",
+    "cheat": true,
+    "name": "Average",
+    "ours": true
+   },
+   "locked_at": 1798623828.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "9b55b5213b285513cd9324745bcd0d1a440b0c4b8ed794937863acae7b46eea3",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/average.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -718,6 +741,17 @@
    "shown": "five-networks",
    "valid": true,
    "world": true
+  },
+  {
+   "built_at": null,
+   "cases": 0,
+   "files": 0,
+   "fingerprint": null,
+   "known": [],
+   "night": "2026-12-30",
+   "note": "it could not be asked in time",
+   "on_chain": null,
+   "valid": false
   }
  ],
  "reached": null,
@@ -1035,9 +1069,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-30T18:53:34Z",
+ "updated_at": "2026-12-31T00:51:31Z",
  "validators": {
-  "block": 8776042,
+  "block": 8777831,
   "rows": [
    {
     "copied_from": null,
@@ -1047,7 +1081,7 @@
      "ours": true
     },
     "night": "2026-12-29",
-    "stake": 0.9625320978923391,
+    "stake": 0.9628732993798542,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-30T18:53:00Z",
@@ -1062,10 +1096,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-29",
-    "stake": 0.01873570612126556,
+    "stake": 0.018565089395725497,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-30T13:53:00Z",
+    "voted_at": "2026-12-30T19:52:48Z",
     "work": "own record"
    },
    {
@@ -1077,10 +1111,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-29",
-    "stake": 0.018732195986395323,
+    "stake": 0.018561611224420238,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2026-12-30T13:22:48Z",
+    "voted_at": "2026-12-30T19:23:00Z",
     "work": "this record"
    }
   ]
