@@ -105,16 +105,17 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2026-12-31T01:51:37Z",
-  "block_hash": "0x550c9586363355db6377b6262b06892ca41742b1348cf85e88b181e0a3bba2bb",
-  "extrinsic": "8778135-0006",
+  "at": "2026-12-31T07:58:06Z",
+  "block_hash": "0xc72383e6ed9588e0b1a7c1f82c491159ec52438fd14600b07ff64f469e807743",
+  "extrinsic": "8779969-0006",
   "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
   "nights": [
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "ok": true,
   "owner": 0,
@@ -722,7 +723,13 @@
    ],
    "night": "2026-12-31",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2026-12-31T07:58:12+00:00",
+    "block_hash": "0x9c97dba4aaa5eea5cf30d9e2dfeab316bf10ac097b8473b8050c318418fbf090",
+    "extrinsic": "8779966-0007",
+    "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": false
@@ -1095,16 +1102,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2026-12-31T07:57:52Z",
+ "updated_at": "2026-12-31T07:59:22Z",
  "validators": {
-  "block": 8779963,
+  "block": 8779971,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-31",
-    "stake": 0.9635163953692272,
+    "stake": 0.9635167745070868,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2026-12-31T06:55:00Z",
@@ -1114,11 +1121,11 @@
     "copied_from": null,
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
-    "night": "2026-12-29",
-    "stake": 0.018243511278023344,
+    "night": "2026-12-31",
+    "stake": 0.018243321691333997,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2026-12-31T01:52:00Z",
+    "voted_at": "2026-12-31T07:58:48Z",
     "work": "this record"
    },
    {
@@ -1126,7 +1133,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-31",
-    "stake": 0.018240093352749443,
+    "stake": 0.018239903801579197,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2026-12-31T07:28:48Z",
