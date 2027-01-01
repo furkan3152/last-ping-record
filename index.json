@@ -1,6 +1,6 @@
 {
  "adrift": {
-  "asked": 54,
+  "asked": 60,
   "marks": {
    "24": {
     "buoys": 7,
@@ -12,10 +12,10 @@
    },
    "48": {
     "buoys": 7,
-    "inside": 41,
+    "inside": 43,
     "kept": 22.3,
     "miss": 17.5,
-    "n": 45,
+    "n": 47,
     "stayed": 34.6
    },
    "72": {
@@ -34,7 +34,7 @@
     "i": 0,
     "last": 1798765200,
     "name": "700 sea miles ESE of Tokyo, JP",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2026-09-06",
     "why": null
    },
@@ -42,49 +42,49 @@
     "code": "41044",
     "far": 47,
     "i": 1,
-    "last": 1798804800,
+    "last": 1798826400,
     "name": "330 sea miles NE St Martin Is",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2026-12-18",
     "why": null
    },
    {
     "code": "41y10",
-    "far": 3417,
+    "far": 3413,
     "i": 2,
-    "last": 1798804800,
+    "last": 1798826400,
     "name": "Adrift hull from 41010",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2025-07-06",
     "why": null
    },
    {
     "code": "42057",
-    "far": 277,
+    "far": 278,
     "i": 3,
-    "last": 1798804800,
+    "last": 1798826400,
     "name": "195 sea miles WSW of Negril, Jamaica",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2026-12-12",
     "why": null
    },
    {
     "code": "43412",
-    "far": 325,
+    "far": 333,
     "i": 4,
-    "last": 1798722000,
+    "last": 1798808400,
     "name": "240 sea miles SW of Manzanillo, MX",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2025-12-05",
     "why": null
    },
    {
     "code": "43413",
-    "far": 707,
+    "far": 732,
     "i": 5,
-    "last": 1798722000,
+    "last": 1798808400,
     "name": "360 sea miles South of Acapulco, MX",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "since": "2026-11-03",
     "why": null
    }
@@ -217,7 +217,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai",
    "key": "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679",
@@ -244,7 +245,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
    "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684",
@@ -271,7 +273,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn",
    "key": "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108",
@@ -298,7 +301,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb",
    "key": "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037",
@@ -325,7 +329,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww",
    "key": "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878",
@@ -352,7 +357,8 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ",
    "key": "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886",
@@ -378,7 +384,8 @@
    "block": 8742239,
    "days": [
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW",
    "key": "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239",
@@ -404,7 +411,8 @@
    "block": 8742242,
    "days": [
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg",
    "key": "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242",
@@ -429,7 +437,8 @@
    "base": false,
    "block": 8750957,
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "hotkey": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx",
    "key": "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957",
@@ -453,7 +462,9 @@
    "asks": null,
    "base": false,
    "block": 8757752,
-   "days": [],
+   "days": [
+    "2026-12-29"
+   ],
    "hotkey": "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf",
    "key": "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf-8757752",
    "label": {
@@ -476,7 +487,9 @@
    "asks": null,
    "base": false,
    "block": 8758317,
-   "days": [],
+   "days": [
+    "2026-12-29"
+   ],
    "hotkey": "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD",
    "key": "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317",
    "label": {
@@ -499,7 +512,9 @@
    "asks": null,
    "base": false,
    "block": 8758351,
-   "days": [],
+   "days": [
+    "2026-12-29"
+   ],
    "hotkey": "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN",
    "key": "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN-8758351",
    "label": {
@@ -522,7 +537,9 @@
    "asks": null,
    "base": false,
    "block": 8758384,
-   "days": [],
+   "days": [
+    "2026-12-29"
+   ],
    "hotkey": "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE",
    "key": "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE-8758384",
    "label": {
@@ -728,7 +745,7 @@
    "known": [
     1160,
     1158,
-    null
+    1138
    ],
    "night": "2026-12-29",
    "note": "",
@@ -760,7 +777,7 @@
    "files": 20,
    "fingerprint": "89c015e58804ce44ad2b9461421bbddf9768d9380b643093c841de432f4152b5",
    "known": [
-    null,
+    1140,
     null,
     null
    ],
@@ -773,6 +790,23 @@
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "ok": true
    },
+   "shown": "five-networks",
+   "valid": true,
+   "world": true
+  },
+  {
+   "built_at": "2027-01-01T18:51:02Z",
+   "cases": 1141,
+   "files": 20,
+   "fingerprint": "ed9053d6358bb7233f7211e0d4f4733ce514e77b8cc40b2ac6e44d6709402cb3",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2027-01-01",
+   "note": "",
+   "on_chain": null,
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -1110,10 +1144,120 @@
     537.475693,
     1320.124001
    ]
+  },
+  "2026-12-29": {
+   "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317": [
+    7.48555059,
+    95.222666,
+    446.996151,
+    1043.273669
+   ],
+   "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": [
+    7.622930903,
+    111.117608,
+    507.153514,
+    1188.289538
+   ],
+   "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": [
+    7.610717436,
+    111.896498,
+    505.345462,
+    1182.740465
+   ],
+   "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN-8758351": [
+    7.487041013,
+    93.830857,
+    450.829784,
+    1068.932567
+   ],
+   "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": [
+    7.630018031,
+    110.996741,
+    518.57081,
+    1170.690726
+   ],
+   "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239": [
+    7.589308586,
+    104.886532,
+    500.703215,
+    1151.589607
+   ],
+   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": [
+    7.610717436,
+    111.896498,
+    505.345462,
+    1182.740465
+   ],
+   "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242": [
+    7.582809635,
+    112.837154,
+    484.460891,
+    1146.670332
+   ],
+   "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE-8758384": [
+    7.489297246,
+    94.330067,
+    463.361825,
+    1059.812425
+   ],
+   "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": [
+    7.594224464,
+    104.546254,
+    500.887086,
+    1238.455804
+   ],
+   "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": [
+    7.582809635,
+    112.837154,
+    484.460891,
+    1146.670332
+   ],
+   "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957": [
+    7.607717691,
+    111.747874,
+    486.404202,
+    1136.647267
+   ],
+   "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf-8757752": [
+    7.492224814,
+    94.969468,
+    460.058676,
+    1068.849364
+   ],
+   "five-networks": [
+    7.645957539,
+    106.428499,
+    521.512279,
+    1248.845522
+   ],
+   "past-winds": [
+    7.670112136,
+    111.52382,
+    539.466297,
+    1284.101962
+   ],
+   "plain": [
+    8.194631113,
+    208.160291,
+    863.464465,
+    2065.719641
+   ],
+   "starter": [
+    7.825892918,
+    137.245436,
+    635.533875,
+    1469.526583
+   ],
+   "strong": [
+    7.730554621,
+    113.323513,
+    578.181371,
+    1360.439656
+   ]
   }
  },
  "silent": {
-  "asked": 10,
+  "asked": 11,
   "back": [
    {
     "after": 59.0,
@@ -1158,14 +1302,22 @@
     "lat": 40.3654,
     "lon": 0.9366,
     "night": "2026-12-31"
+   },
+   {
+    "code": "7894594",
+    "i": 0,
+    "last": 1798596000,
+    "lat": 40.31,
+    "lon": -176.453,
+    "night": "2027-01-01"
    }
   ],
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T12:54:20Z",
+ "updated_at": "2027-01-01T18:54:32Z",
  "validators": {
-  "block": 8788646,
+  "block": 8790447,
   "rows": [
    {
     "copied_from": null,
@@ -1175,7 +1327,7 @@
      "ours": true
     },
     "night": "2026-12-31",
-    "stake": 0.9651295589329353,
+    "stake": 0.9654614659292422,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-01T12:53:48Z",
@@ -1190,10 +1342,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-31",
-    "stake": 0.01743685393413514,
+    "stake": 0.017270884889671493,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-01T09:53:36Z",
+    "voted_at": "2027-01-01T13:53:36Z",
     "work": "own record"
    },
    {
@@ -1205,10 +1357,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-31",
-    "stake": 0.01743358713292959,
+    "stake": 0.017267649181086208,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-01T09:23:24Z",
+    "voted_at": "2027-01-01T13:23:36Z",
     "work": "this record"
    }
   ]
