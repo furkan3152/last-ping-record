@@ -95,9 +95,9 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2027-01-01T06:52:22Z",
-  "block_hash": "0x33cc40565522349466d204f1cb94a55c98689beb65295b4cd0d481076459175f",
-  "extrinsic": "8786843-0006",
+  "at": "2027-01-01T08:52:16Z",
+  "block_hash": "0xfd04d432ae6fb8cda737c34ffa4b2fc22f94ed65c8f713da8554b24a9ec30f37",
+  "extrinsic": "8787443-0006",
   "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
   "nights": [
    "2026-12-23",
@@ -1163,9 +1163,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T08:52:10Z",
+ "updated_at": "2027-01-01T08:54:11Z",
  "validators": {
-  "block": 8787435,
+  "block": 8787445,
   "rows": [
    {
     "copied_from": null,
@@ -1175,10 +1175,10 @@
      "ours": true
     },
     "night": "2026-12-31",
-    "stake": 0.9649106953532117,
+    "stake": 0.9649111094562952,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2027-01-01T06:53:36Z",
+    "voted_at": "2027-01-01T08:53:36Z",
     "work": "this record"
    },
    {
@@ -1190,7 +1190,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-31",
-    "stake": 0.017546295975019575,
+    "stake": 0.01754608890408046,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2027-01-01T07:53:24Z",
@@ -1205,7 +1205,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-31",
-    "stake": 0.017543008671768685,
+    "stake": 0.017542801639624368,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2027-01-01T07:23:24Z",
