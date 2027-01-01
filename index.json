@@ -95,9 +95,9 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2027-01-01T12:52:35Z",
-  "block_hash": "0x27d185e49bea1875bda7954bb4fa81bb9dd89d66a8b7f9109abd06658df10869",
-  "extrinsic": "8788644-0010",
+  "at": "2027-01-01T18:55:04Z",
+  "block_hash": "0xab8bc6cbffbd5843649f76cc272bca630dc84dddc05551d5cf54871db59beaea",
+  "extrinsic": "8790454-0008",
   "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
   "nights": [
    "2026-12-23",
@@ -105,7 +105,8 @@
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "ok": true,
   "owner": 0,
@@ -806,7 +807,13 @@
    ],
    "night": "2027-01-01",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2027-01-01T18:55:12+00:00",
+    "block_hash": "0x66332b5456b41f06dd49d03317c26c03efe6a008b3732432186f629e1ed885b2",
+    "extrinsic": "8790451-0007",
+    "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -1315,9 +1322,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T18:54:32Z",
+ "updated_at": "2027-01-01T18:56:23Z",
  "validators": {
-  "block": 8790447,
+  "block": 8790456,
   "rows": [
    {
     "copied_from": null,
@@ -1326,11 +1333,11 @@
      "name": "Our nightly job",
      "ours": true
     },
-    "night": "2026-12-31",
-    "stake": 0.9654614659292422,
+    "night": "2027-01-01",
+    "stake": 0.9654614697634303,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2027-01-01T12:53:48Z",
+    "voted_at": "2027-01-01T18:55:48Z",
     "work": "this record"
    },
    {
@@ -1342,7 +1349,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-31",
-    "stake": 0.017270884889671493,
+    "stake": 0.01727088297239789,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2027-01-01T13:53:36Z",
@@ -1357,7 +1364,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-31",
-    "stake": 0.017267649181086208,
+    "stake": 0.017267647264171807,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2027-01-01T13:23:36Z",
