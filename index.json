@@ -42,7 +42,7 @@
     "code": "41044",
     "far": 47,
     "i": 1,
-    "last": 1798790400,
+    "last": 1798804800,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-31",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3418,
+    "far": 3417,
     "i": 2,
-    "last": 1798790400,
+    "last": 1798804800,
     "name": "Adrift hull from 41010",
     "night": "2026-12-31",
     "since": "2025-07-06",
@@ -62,7 +62,7 @@
     "code": "42057",
     "far": 277,
     "i": 3,
-    "last": 1798790400,
+    "last": 1798804800,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-31",
     "since": "2026-12-12",
@@ -1163,9 +1163,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T08:54:11Z",
+ "updated_at": "2027-01-01T12:52:29Z",
  "validators": {
-  "block": 8787445,
+  "block": 8788636,
   "rows": [
    {
     "copied_from": null,
@@ -1175,7 +1175,7 @@
      "ours": true
     },
     "night": "2026-12-31",
-    "stake": 0.9649111094562952,
+    "stake": 0.9651293672610431,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-01T08:53:36Z",
@@ -1190,10 +1190,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-31",
-    "stake": 0.01754608890408046,
+    "stake": 0.017436949779059484,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-01T07:53:24Z",
+    "voted_at": "2027-01-01T09:53:36Z",
     "work": "own record"
    },
    {
@@ -1205,10 +1205,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-31",
-    "stake": 0.017542801639624368,
+    "stake": 0.01743368295989735,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-01T07:23:24Z",
+    "voted_at": "2027-01-01T09:23:24Z",
     "work": "this record"
    }
   ]
