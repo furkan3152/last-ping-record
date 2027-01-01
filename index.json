@@ -20,11 +20,11 @@
    },
    "72": {
     "buoys": 7,
-    "inside": 37,
-    "kept": 34.9,
-    "miss": 26.6,
-    "n": 41,
-    "stayed": 55.0
+    "inside": 40,
+    "kept": 33.3,
+    "miss": 26.4,
+    "n": 44,
+    "stayed": 48.2
    }
   },
   "now": [
@@ -42,7 +42,7 @@
     "code": "41044",
     "far": 47,
     "i": 1,
-    "last": 1798783200,
+    "last": 1798790400,
     "name": "330 sea miles NE St Martin Is",
     "night": "2026-12-31",
     "since": "2026-12-18",
@@ -52,7 +52,7 @@
     "code": "41y10",
     "far": 3418,
     "i": 2,
-    "last": 1798783200,
+    "last": 1798790400,
     "name": "Adrift hull from 41010",
     "night": "2026-12-31",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 276,
+    "far": 277,
     "i": 3,
-    "last": 1798783200,
+    "last": 1798790400,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2026-12-31",
     "since": "2026-12-12",
@@ -1163,9 +1163,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T06:54:09Z",
+ "updated_at": "2027-01-01T08:52:10Z",
  "validators": {
-  "block": 8786845,
+  "block": 8787435,
   "rows": [
    {
     "copied_from": null,
@@ -1175,7 +1175,7 @@
      "ours": true
     },
     "night": "2026-12-31",
-    "stake": 0.9648430922917435,
+    "stake": 0.9649106953532117,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-01T06:53:36Z",
@@ -1190,10 +1190,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2026-12-31",
-    "stake": 0.01758010067144519,
+    "stake": 0.017546295975019575,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-01T01:51:36Z",
+    "voted_at": "2027-01-01T07:53:24Z",
     "work": "own record"
    },
    {
@@ -1205,10 +1205,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2026-12-31",
-    "stake": 0.017576807036811398,
+    "stake": 0.017543008671768685,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-01T01:21:48Z",
+    "voted_at": "2027-01-01T07:23:24Z",
     "work": "this record"
    }
   ]
