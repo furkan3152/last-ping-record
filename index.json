@@ -105,9 +105,9 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2027-01-01T01:21:24Z",
-  "block_hash": "0xf72b96c59fffac7e5bc799a2386a7e4240a11bd2ab554396613068bcdafdad15",
-  "extrinsic": "8785184-0006",
+  "at": "2027-01-01T07:22:07Z",
+  "block_hash": "0x9f02200a9097560a1e3bd964fc58656a92f758b2427fb73e7052a8d34aa5e845",
+  "extrinsic": "8786992-0006",
   "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
   "nights": [
    "2026-12-23",
@@ -1102,16 +1102,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T07:22:02Z",
+ "updated_at": "2027-01-01T07:23:58Z",
  "validators": {
-  "block": 8786984,
+  "block": 8786994,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2026-12-31",
-    "stake": 0.9648572895161255,
+    "stake": 0.964857301402468,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-01T06:53:36Z",
@@ -1122,7 +1122,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2026-12-31",
-    "stake": 0.017573001394228807,
+    "stake": 0.017572995450500804,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2027-01-01T01:51:36Z",
@@ -1133,10 +1133,10 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2026-12-31",
-    "stake": 0.017569709089645724,
+    "stake": 0.01756970314703128,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-01T01:21:48Z",
+    "voted_at": "2027-01-01T07:23:24Z",
     "work": "this record"
    }
   ]
