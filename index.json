@@ -778,7 +778,7 @@
    "fingerprint": "b40ee87aa63d50dcb221f90d3a0caaae874e43a65c03e84bd85aa614735898a3",
    "known": [
     1140,
-    null,
+    1152,
     null
    ],
    "night": "2026-12-31",
@@ -800,7 +800,7 @@
    "files": 20,
    "fingerprint": "654d9c417caca76d09be410c5ed142e31304e7947b36ef991eb5ced4a47b10da",
    "known": [
-    null,
+    1136,
     null,
     null
    ],
@@ -813,6 +813,23 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "ok": true
    },
+   "shown": "five-networks",
+   "valid": true,
+   "world": false
+  },
+  {
+   "built_at": "2027-01-02T07:51:08Z",
+   "cases": 1149,
+   "files": 22,
+   "fingerprint": "886e81b4186bf11ce173146270732f703e640a0cb44c88a4a05ad1e8efdd74b2",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2027-01-02",
+   "note": "",
+   "on_chain": null,
    "shown": "five-networks",
    "valid": true,
    "world": false
@@ -1295,19 +1312,19 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-02T01:52:21Z",
+ "updated_at": "2027-01-02T07:54:40Z",
  "validators": {
-  "block": 8792536,
+  "block": 8794347,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.9656707638149657,
+    "stake": 0.9658964176804292,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2027-01-02T00:51:48Z",
+    "voted_at": "2027-01-02T06:53:36Z",
     "work": "unknown"
    },
    {
@@ -1315,7 +1332,7 @@
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.017166226142764085,
+    "stake": 0.017053388640142154,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2027-01-02T01:51:48Z",
@@ -1326,10 +1343,10 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.017163010042270156,
+    "stake": 0.0170501936794286,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-02T01:21:48Z",
+    "voted_at": "2027-01-02T07:23:36Z",
     "work": "unknown"
    }
   ]
