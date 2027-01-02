@@ -42,7 +42,7 @@
     "code": "41044",
     "far": 47,
     "i": 1,
-    "last": 1798826400,
+    "last": 1798848000,
     "name": "330 sea miles NE St Martin Is",
     "night": "2027-01-01",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3413,
+    "far": 3411,
     "i": 2,
-    "last": 1798826400,
+    "last": 1798848000,
     "name": "Adrift hull from 41010",
     "night": "2027-01-01",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 278,
+    "far": 277,
     "i": 3,
-    "last": 1798826400,
+    "last": 1798848000,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2027-01-01",
     "since": "2026-12-12",
@@ -600,6 +600,48 @@
    "share": 0.0,
    "status": "waiting",
    "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/average.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8787459,
+   "days": [],
+   "hotkey": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA",
+   "key": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459",
+   "label": {
+    "about": "one-button miner",
+    "name": "saatci-1"
+   },
+   "locked_at": 1798793808.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "a839d96b0a344d096fd45e873e0b48fd634e325c71359009b5c3c17e331bbbac",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://box.lastping.org/f/saatci-1/8357df8f2d4071fa.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8789259,
+   "days": [],
+   "hotkey": "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq",
+   "key": "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq-8789259",
+   "label": {
+    "about": "one-button miner",
+    "name": "miner-xhpsq"
+   },
+   "locked_at": 1798815408.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "6aff7c77b6623a3053ed0c5dbc16ca17210c6b63ca5d8a6f16f3b3dc56a46802",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://box.lastping.org/f/miner-xhpsq/441e4cb6cda4ccce.onnx",
    "why": ""
   }
  ],
@@ -1322,9 +1364,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T18:56:23Z",
+ "updated_at": "2027-01-02T00:51:25Z",
  "validators": {
-  "block": 8790456,
+  "block": 8792231,
   "rows": [
    {
     "copied_from": null,
@@ -1334,7 +1376,7 @@
      "ours": true
     },
     "night": "2027-01-01",
-    "stake": 0.9654614697634303,
+    "stake": 0.9656318537940645,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-01T18:55:48Z",
@@ -1348,11 +1390,11 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
-    "night": "2026-12-31",
-    "stake": 0.01727088297239789,
+    "night": "2027-01-01",
+    "stake": 0.01718568297547776,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-01T13:53:36Z",
+    "voted_at": "2027-01-01T19:55:00Z",
     "work": "own record"
    },
    {
@@ -1363,11 +1405,11 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
-    "night": "2026-12-31",
-    "stake": 0.017267647264171807,
+    "night": "2027-01-01",
+    "stake": 0.01718246323045769,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-01T13:23:36Z",
+    "voted_at": "2027-01-01T19:25:24Z",
     "work": "this record"
    }
   ]
