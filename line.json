@@ -12,7 +12,7 @@
  ],
  "reached": null,
  "shares": {},
- "updated_at": "2027-01-01T19:54:11Z",
+ "updated_at": "2027-01-02T01:51:00Z",
  "verdicts": {
   "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317": {
    "against": null,
@@ -68,6 +68,15 @@
    "days": [
     "2026-12-29"
    ],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq-8789259": {
+   "against": null,
+   "asks": null,
+   "days": [],
    "note": "",
    "ratio": null,
    "silent": null,
@@ -147,6 +156,15 @@
     "2026-12-28",
     "2026-12-29"
    ],
+   "note": "",
+   "ratio": null,
+   "silent": null,
+   "status": "waiting"
+  },
+  "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459": {
+   "against": null,
+   "asks": null,
+   "days": [],
    "note": "",
    "ratio": null,
    "silent": null,
