@@ -105,9 +105,9 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2027-01-02T01:51:30Z",
-  "block_hash": "0x8d24487126e603ed069fa31b5c9b2a5e902e8edf0453c7ce05b25d83043bf2ae",
-  "extrinsic": "8792534-0008",
+  "at": "2027-01-02T07:54:57Z",
+  "block_hash": "0x59b782e33eec4326dee7150345a1dcb54a9742ddbde07ad30464064f202d7b0c",
+  "extrinsic": "8794354-0008",
   "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
   "nights": [
    "2026-12-23",
@@ -829,7 +829,13 @@
    ],
    "night": "2027-01-02",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2027-01-02T07:55:12+00:00",
+    "block_hash": "0xa44bbec2b0fe1ec93adf6a2f3ea3d50fbe8dd7b89ac72d237cadb3089c46974e",
+    "extrinsic": "8794351-0008",
+    "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": false
@@ -1312,16 +1318,16 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-02T07:54:40Z",
+ "updated_at": "2027-01-02T07:56:21Z",
  "validators": {
-  "block": 8794347,
+  "block": 8794356,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.9658964176804292,
+    "stake": 0.9658968484764614,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-02T06:53:36Z",
@@ -1331,11 +1337,11 @@
     "copied_from": null,
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
-    "night": "2027-01-01",
-    "stake": 0.017053388640142154,
+    "night": "2027-01-02",
+    "stake": 0.017053173221946733,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-02T01:51:48Z",
+    "voted_at": "2027-01-02T07:55:48Z",
     "work": "this record"
    },
    {
@@ -1343,7 +1349,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.0170501936794286,
+    "stake": 0.01704997830159188,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2027-01-02T07:23:36Z",
