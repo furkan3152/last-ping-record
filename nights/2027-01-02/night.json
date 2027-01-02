@@ -1,0 +1,258 @@
+{
+ "answers": {
+  "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317": "f0e7608df8e523f59bb5cdd2e69526d487e613dd0812b8f39ec686d63419014e",
+  "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": "fbec6fb31be0c3887341d3440144ac4ffcae59b963f5488c6c3ed526eed954ca",
+  "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn-8773294": "3ac6d1b7978b1698668e2349f2d280dbc02ca647ce41184c6eba2cc8068ddb4a",
+  "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": "3f2a8802932ff4b0d2fa68591508014023a9fd456b7636e25a5ed59816000c4f",
+  "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN-8758351": "f1d8d482a5da81fc21e1b5ef33dfc5f8a9b4f1851d7a955a247ed82c0979715d",
+  "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq-8789259": "3f08487304ae4f57f78887d264407fa427abd13815cde8e2be7d238024cd4ea6",
+  "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": "8ef7a812d48a356a0c330a2e96fe25b2d62db690cb687f1ada275795bea99743",
+  "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239": "7bd6b4104bd448d12ca7a10516f92122e1e0fae5d5b004fd684e4f3c41c82521",
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": "3f2a8802932ff4b0d2fa68591508014023a9fd456b7636e25a5ed59816000c4f",
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242": "408357d1b0b38be4934573782843bc80596ecbd6f2b3a071f76b249631d494cc",
+  "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE-8758384": "518fa9fb43cb2696544ea8e0ec4c9516f462a35ca1886a6d4f65e13b3cf7fce9",
+  "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": "e1ade9491041d477fd6fb87f71a30174e3b1f47fc4fd90ba749740958e89dd7f",
+  "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459": "eb4c46d6a3d60a8c8ad284b1891ed21fcc51b37f09013905ccc9504e68a2ff06",
+  "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": "408357d1b0b38be4934573782843bc80596ecbd6f2b3a071f76b249631d494cc",
+  "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957": "a81888deac70d93e75e2b7aac6a41a546ab2300d185abf60d4d4589f472f3abe",
+  "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf-8757752": "f591f1264a24feeaac2c1371b57994136228c10168417565ccaecadd6cfb9225",
+  "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr-8765657": "4a907efc3f3e6090f6638558ba9befbce3d2946b4f02346d43f0ee0e25f43509",
+  "five-networks": "48d08770afea515a98b784cd5fe45577c0ecfe1ed1f20af8687ded100c1e33b9",
+  "past-winds": "be43ec786b4afd81fe212c683d6818cea025c41450b4a14cee65b52dc91112ee",
+  "plain": "b968e29deb2371100917a0e9c44f4bf79e45f67146fdff29633ab5ba8fc8003d",
+  "starter": "bca316c6adbb0497e5d9eccbbafd27165c827eb70d77405f23e2e78a79cac85f",
+  "strong": "cb2138ca8a84c49d200e6e9d10a7c3c6cd172742651e4c2c1ddd07d207fc1264"
+ },
+ "broken": {},
+ "built_at": "2027-01-02T08:51:05Z",
+ "cases": 1149,
+ "dropped": {
+  "frozen": 6,
+  "late": 38,
+  "stranded": 105,
+  "twin": 0
+ },
+ "files": {
+  "5CcQaA287dFdV53A2qSsRMWsRa2Y4FKT45wA5EgqBkTUdhkD-8758317": "ef7c85d1719d9f7ff68676e0c182e41e833b400472ca201315664a525f41efca",
+  "5CdGucnhDg1oAy53JWx4uZM57DjhGT7ThZASfTgTs6YMLiqn-8736108": "07a16b2915993123afb0e87014aeaf48d2c552664df91eb791f7de747daa2d20",
+  "5Chxhgb58LP2WcrFbxY7z7DvYAYYHorYexWitYcv8L4dmzLn-8773294": "9b55b5213b285513cd9324745bcd0d1a440b0c4b8ed794937863acae7b46eea3",
+  "5CosJQUdBhBP7XYgHDcm3yZwgBDTHqiqEgUMxaTA6u9Pb8Ai-8735679": "d544d98694e6c4c5ef4cc650a5a0210ba00b62b7af69ba157063afd307205a90",
+  "5CowLieAfinpHhHDn4WeLzDZTAb5EcMZWnZRFridm3THiZnN-8758351": "990a4a1d72909a8d10466c6b5ed4275df5a1de3c71b90ec9479483bf3a82b46f",
+  "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq-8789259": "6aff7c77b6623a3053ed0c5dbc16ca17210c6b63ca5d8a6f16f3b3dc56a46802",
+  "5DXWivBUK64XvyS721ayGtFmDLeQUUvjxbqcVnDdYwMyenjb-8738037": "2a144d501fcd04da4644968b82f5ff785bad5a805eb490a34ba390b019502d4b",
+  "5DZq46XCguMVBcgMECFNXiKdYhS9mfxSwr2o7kRct4JiEPoW-8742239": "622f32337ad25b280b2ef98f6a99d9959e0d35db51aaca81118b876e450f517c",
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8735684": "d544d98694e6c4c5ef4cc650a5a0210ba00b62b7af69ba157063afd307205a90",
+  "5EUgW84YExsDUTmMxn5LuTWs2MHVF1AQfgDNfMBcH3ybXrxg-8742242": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+  "5FRktJ9aVCCLqbeggLBckkCC76mbtpEqymA7Mf2hbhRUveWE-8758384": "c549f48adde051cd22e8dad1c3a1b0e25c04419624655f8fa919ec3691e26ecc",
+  "5FeNgteq3SW9oUWUm9YsahrHNg3R2ksMzh1kvggCkL6aiuYJ-8740886": "4c58cd0e9f26f868607d2505a98c1ad5308a02fce57c3787d83da8ef9602893e",
+  "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459": "a839d96b0a344d096fd45e873e0b48fd634e325c71359009b5c3c17e331bbbac",
+  "5GbFMXazufkkd2AQfBwEeyoAoHg16iep9jJmQMYWBL1FY2Ww-8740878": "580803dfa2d2f5653e98f229c838d003585cf3a7aa5a7d139963d554205ebf4f",
+  "5GpYDrQGhPkQapeZTHmA8fsjGuHrSvqhZF7ieK2BimV4LwJx-8750957": "6930c63dfab3c12a100549a00ce5a7baae15aeb304e6b86f211567430dfb40a7",
+  "5GxmzQMDUTJqA8xQdNdGxZwv2L6wW6YtWfhbMMnscsBjM6mf-8757752": "92be41980ed7ce0a41beaaabf95acd10140b1bd1ec5cf29eca50255a913be68b",
+  "5Hdqp9TK9YuEFP5tnaA1Xd2oL7a8cB1EN4fvP9GxjLYZqLUr-8765657": "cd81f897b642de4fd500270e49f57e94c70b48e08765cacd7be718bd7d7a374e",
+  "five-networks": "bbedd4ae044b460e7cc06687bce5d099df9967eee360b0da403e6842c065989c",
+  "past-winds": "e39fb4986ef05e02e7b50bdbeb246e8f973ed88d188e8bbb888cccceb31db4b1",
+  "plain": "87dc13e3ca4e681736e0df4077749f95c941b7e88d3b2a39211e3ef99a229b92",
+  "starter": "69e87767754b606c0e6a91fcba1f4686ed8a80de1d228da88b806b8d69f48e1f",
+  "strong": "813e80bb1ba7186c54021af39b62136beb02a11614fc076581f86a4b8fe897fb"
+ },
+ "fingerprint": "4499dbc682f9d408fec313a4968f7d3564f09179d8dc5bfd6b01d0c451782e1f",
+ "machine": "Linux x86_64 AVX2 FMA3, onnxruntime 1.32.0",
+ "night": "2027-01-02",
+ "on_chain": null,
+ "package": "39a270dafe036877d4d88fe32a35c4984dd250698da1cd9cc314da348e4c506f",
+ "rules": 1,
+ "sources": [
+  [
+   "wind/2027-01-02/-120",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261227/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "53afd11ae756f0ed03120327cf36c86d3d10e1827761a797397ed5f763147046"
+  ],
+  [
+   "wind/2027-01-02/-114",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261227/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "23d3c964b7fa829a641e082846a8949eeb5d41493592d7edd7860cb88caf5935"
+  ],
+  [
+   "wind/2027-01-02/-108",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261227/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "0d79d2a854dd6577a79a627e04531ec6a199562e3250062a213157a7a51a79e7"
+  ],
+  [
+   "wind/2027-01-02/-102",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261227/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "0b130b8b1df833c2ed5e48f88a9d0d7e85faf32bfb23a87ecd9325298583eb02"
+  ],
+  [
+   "wind/2027-01-02/-96",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261228/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "bf03cf1935fb05da5556e7c319bb08bbc6c2c93c96273b5b5c136f411584fccd"
+  ],
+  [
+   "wind/2027-01-02/-90",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261228/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "a70e9d00be6a6f8c25edeca2ada8ab255d54c0d58830df415e967e863827820b"
+  ],
+  [
+   "wind/2027-01-02/-84",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261228/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "f82637bb8185f71c743fd3aab0a42745370b75605adddfa2bf396112810f29e8"
+  ],
+  [
+   "wind/2027-01-02/-78",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261228/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "636c27febf6f94d8eae0b4d108fd2a7db9120b3f8b92844844e47c6bd305273a"
+  ],
+  [
+   "wind/2027-01-02/-72",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261229/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "c8acfa81908233d25944b39dca9d35967046a6660f68133a16c59bd9b1bab2b4"
+  ],
+  [
+   "wind/2027-01-02/-66",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261229/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "aff9048d889995e9fb8b5fdc3c2cf27ec4d114d3f06f86c7cca752b04de0b1af"
+  ],
+  [
+   "wind/2027-01-02/-60",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261229/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "d85c0c6ef02cbafbbc34a0ecc80c0d826cb4fbee7ffe88c1b04ed4514a790c72"
+  ],
+  [
+   "wind/2027-01-02/-54",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261229/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "556ee388057750eda4bb6bff8036446d536fcaa6703c8e639aa96add3fbfdee5"
+  ],
+  [
+   "wind/2027-01-02/-48",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "4595a58824cca59caef1de02070584822e1f4cdf9037c4881945a6e7dbd6e4e3"
+  ],
+  [
+   "wind/2027-01-02/-42",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "94a7be7da9ca3a59ac607319df6f57a24fc1985824ac165d5817727c676349ea"
+  ],
+  [
+   "wind/2027-01-02/-36",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "4793708b98203dbfe8d99cb7c2f1a4b000f946e83c0d42be4fa3bec00d862605"
+  ],
+  [
+   "wind/2027-01-02/-30",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "292d86f711c2003918a8d0cb92f75517ee03cf388c149b18cd27ec8293750f41"
+  ],
+  [
+   "wind/2027-01-02/-24",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261231/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "edd38d306f45512c555e274c4fd16cd71ce2dc6ca44f41b5a4f5beea8cd7e467"
+  ],
+  [
+   "wind/2027-01-02/-18",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261231/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "0cbbf366089f0ab6eb5acfb69d6784cc338aeb1c1a223b4e45b98d1c08e6e54f"
+  ],
+  [
+   "wind/2027-01-02/-12",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261231/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "7a012b21c92351d765075fdc297985343681e00d33e59cb7b2f5cf96007a65f9"
+  ],
+  [
+   "wind/2027-01-02/-6",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261231/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "dd5afac66381c0b2a5cc9ded2f36221ce998398c1c5bc942d662d7d5f9fb2ebf"
+  ],
+  [
+   "wind/2027-01-02/+0",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f006",
+   "2bbe96621405ad693e377cded5ad2bd9f442220f3b7d5ca7fafce6fcab546548"
+  ],
+  [
+   "wind/2027-01-02/+6",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f012",
+   "91a37434c9d92f14dbe09687f70ba6a7b0046b50d351f8f911564c0ac6f7d744"
+  ],
+  [
+   "wind/2027-01-02/+12",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+   "21bbc01334da9bf554323d6bd69ad3e0b16859a22d63f82505094145dca59c80"
+  ],
+  [
+   "wind/2027-01-02/+18",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+   "557db4132e51b1733b83fecf1900f99445f2a59530b19f19de1e6e7898c3875e"
+  ],
+  [
+   "wind/2027-01-02/+24",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f030",
+   "aa8fff63bd08dbcfa7e11eeac3194566b397112ccd1740909e7e47fe59a29b2e"
+  ],
+  [
+   "wind/2027-01-02/+30",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f036",
+   "09326a4cceb82294f092c45deb7a8aa14883d11ee0a9cc2702eeeaf5ef83bf5a"
+  ],
+  [
+   "wind/2027-01-02/+36",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f042",
+   "2c97dac22fc42d315fb8f2ec6e16fd08371f061480c3735526ea421f3b1064ed"
+  ],
+  [
+   "wind/2027-01-02/+42",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f048",
+   "5aa5b03f8358cd2c945405ceea786dc7650780eece0cd4e531a73557d17cbb12"
+  ],
+  [
+   "wind/2027-01-02/+48",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f054",
+   "a63d89b50d89b0645e065c8045e61510f8862af2ad8d22fdb585a1d436656c60"
+  ],
+  [
+   "wind/2027-01-02/+54",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f060",
+   "012ae1cfdd58c923dc49d6781c9bfc16bad447f7f6885edbb6e0160c75a144fb"
+  ],
+  [
+   "wind/2027-01-02/+60",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f066",
+   "2d6e144619d0dfcd60e039e3cbba776d49f66ca1823032e1c5670d3e7c764c70"
+  ],
+  [
+   "wind/2027-01-02/+66",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f072",
+   "58895eccabee2c2cfdd7003b23b66ce70ccd225c7358cc842ab7776cbe44d6ed"
+  ],
+  [
+   "wind/2027-01-02/+72",
+   "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/atmos/gfs.t18z.pgrb2.0p25.f078",
+   "5f4d47071d8fa0c2f55fbe7b1c1ae924bb4169c9035257a8260acaf380939bc2"
+  ],
+  [
+   "current/2027-01-02/-36",
+   "https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_u3z/runs/FMRC_ESPC-D-V02_u3z_RUN_2026-12-31T12:00:00Z?var=water_u&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2026-12-31T12:00:00Z&vertCoord=0&accept=netcdf4 https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_v3z/runs/FMRC_ESPC-D-V02_v3z_RUN_2026-12-31T12:00:00Z?var=water_v&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2026-12-31T12:00:00Z&vertCoord=0&accept=netcdf4",
+   "61cf6bcccc5f64ef6c0aee2e7e1c2b284629698acb35146e8134830333f83ad2"
+  ],
+  [
+   "current/2027-01-02/+12",
+   "https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_u3z/runs/FMRC_ESPC-D-V02_u3z_RUN_2026-12-31T12:00:00Z?var=water_u&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-02T12:00:00Z&vertCoord=0&accept=netcdf4 https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_v3z/runs/FMRC_ESPC-D-V02_v3z_RUN_2026-12-31T12:00:00Z?var=water_v&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-02T12:00:00Z&vertCoord=0&accept=netcdf4",
+   "eff3f77f38642d36769335f30c51be0e393ca7e0ad999371ad85e36a5a2e1575"
+  ],
+  [
+   "current/2027-01-02/+36",
+   "https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_u3z/runs/FMRC_ESPC-D-V02_u3z_RUN_2026-12-31T12:00:00Z?var=water_u&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-03T12:00:00Z&vertCoord=0&accept=netcdf4 https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_v3z/runs/FMRC_ESPC-D-V02_v3z_RUN_2026-12-31T12:00:00Z?var=water_v&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-03T12:00:00Z&vertCoord=0&accept=netcdf4",
+   "70faab0a993f4df521333333c9247dfcbb198643760b6e0c701b8458f663d898"
+  ],
+  [
+   "current/2027-01-02/+60",
+   "https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_u3z/runs/FMRC_ESPC-D-V02_u3z_RUN_2026-12-31T12:00:00Z?var=water_u&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-04T12:00:00Z&vertCoord=0&accept=netcdf4 https://ncss.hycom.org/thredds/ncss/FMRC_ESPC-D-V02_v3z/runs/FMRC_ESPC-D-V02_v3z_RUN_2026-12-31T12:00:00Z?var=water_v&disableLLSubset=on&disableProjSubset=on&horizStride=6&time=2027-01-04T12:00:00Z&vertCoord=0&accept=netcdf4",
+   "11210326d8483cbc9f6c8c94f779e82857355d56fbc00b3f9fb41f2e7b01c65f"
+  ],
+  [
+   "satellite/2027-01-02",
+   "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.nc?u_current[(2026-12-31T00:00:00Z)][][],v_current[(2026-12-31T00:00:00Z)][][]",
+   "d6d5801f0a0e39d81b5cd8c99413caccb7092662f3627b51fcbc5db6d98a8cae"
+  ]
+ ],
+ "valid": true
+}

@@ -1,6 +1,6 @@
 {
  "adrift": {
-  "asked": 60,
+  "asked": 65,
   "marks": {
    "24": {
     "buoys": 7,
@@ -34,57 +34,57 @@
     "i": 0,
     "last": 1798851600,
     "name": "700 sea miles ESE of Tokyo, JP",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2026-09-06",
     "why": null
    },
    {
     "code": "41044",
     "far": 46,
-    "i": 1,
-    "last": 1798869600,
+    "i": null,
+    "last": 1798876800,
     "name": "330 sea miles NE St Martin Is",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2026-12-18",
     "why": "stranded"
    },
    {
     "code": "41y10",
     "far": 3407,
-    "i": 2,
-    "last": 1798869600,
+    "i": 1,
+    "last": 1798876800,
     "name": "Adrift hull from 41010",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2025-07-06",
     "why": null
    },
    {
     "code": "42057",
     "far": 277,
-    "i": 3,
-    "last": 1798869600,
+    "i": 2,
+    "last": 1798876800,
     "name": "195 sea miles WSW of Negril, Jamaica",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2026-12-12",
     "why": null
    },
    {
     "code": "43412",
     "far": 333,
-    "i": 4,
+    "i": 3,
     "last": 1798808400,
     "name": "240 sea miles SW of Manzanillo, MX",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2025-12-05",
     "why": null
    },
    {
     "code": "43413",
     "far": 732,
-    "i": 5,
+    "i": 4,
     "last": 1798808400,
     "name": "360 sea miles South of Acapulco, MX",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "since": "2026-11-03",
     "why": null
    }
@@ -821,7 +821,7 @@
    "fingerprint": "89c015e58804ce44ad2b9461421bbddf9768d9380b643093c841de432f4152b5",
    "known": [
     1140,
-    null,
+    1152,
     null
    ],
    "night": "2026-12-31",
@@ -843,7 +843,7 @@
    "files": 20,
    "fingerprint": "ed9053d6358bb7233f7211e0d4f4733ce514e77b8cc40b2ac6e44d6709402cb3",
    "known": [
-    null,
+    1136,
     null,
     null
    ],
@@ -856,6 +856,23 @@
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "ok": true
    },
+   "shown": "five-networks",
+   "valid": true,
+   "world": true
+  },
+  {
+   "built_at": "2027-01-02T08:51:05Z",
+   "cases": 1149,
+   "files": 22,
+   "fingerprint": "4499dbc682f9d408fec313a4968f7d3564f09179d8dc5bfd6b01d0c451782e1f",
+   "known": [
+    null,
+    null,
+    null
+   ],
+   "night": "2027-01-02",
+   "note": "",
+   "on_chain": null,
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -1306,7 +1323,7 @@
   }
  },
  "silent": {
-  "asked": 11,
+  "asked": 12,
   "back": [
    {
     "after": 59.0,
@@ -1345,28 +1362,28 @@
   "inside": 2,
   "now": [
    {
-    "code": "3801875",
-    "i": 0,
-    "last": 1798567200,
-    "lat": 40.3654,
-    "lon": 0.9366,
-    "night": "2026-12-31"
-   },
-   {
     "code": "7894594",
     "i": 0,
     "last": 1798596000,
     "lat": 40.31,
     "lon": -176.453,
     "night": "2027-01-01"
+   },
+   {
+    "code": "2802124",
+    "i": 0,
+    "last": 1798758000,
+    "lat": 30.5397,
+    "lon": -48.8824,
+    "night": "2027-01-02"
    }
   ],
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-02T06:54:09Z",
+ "updated_at": "2027-01-02T08:54:23Z",
  "validators": {
-  "block": 8794045,
+  "block": 8794646,
   "rows": [
    {
     "copied_from": null,
@@ -1376,7 +1393,7 @@
      "ours": true
     },
     "night": "2027-01-01",
-    "stake": 0.9658493362799673,
+    "stake": 0.9656347951525801,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-02T06:53:36Z",
@@ -1390,11 +1407,11 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
-    "night": "2027-01-01",
-    "stake": 0.017076931545462554,
+    "night": "2027-01-02",
+    "stake": 0.017024493202260307,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-02T01:51:48Z",
+    "voted_at": "2027-01-02T07:55:48Z",
     "work": "own record"
    },
    {
@@ -1406,10 +1423,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2027-01-01",
-    "stake": 0.017073732174570058,
+    "stake": 0.017021303656320583,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-02T01:21:48Z",
+    "voted_at": "2027-01-02T07:23:36Z",
     "work": "this record"
    }
   ]
