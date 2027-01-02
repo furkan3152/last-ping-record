@@ -95,9 +95,9 @@
  "best": "five-networks",
  "burned": 1.0,
  "last_payment": {
-  "at": "2027-01-02T06:52:20Z",
-  "block_hash": "0xe93c77dd24796030cde3b48d61cfa95df9ef89eea03eea1229654aebba598bd3",
-  "extrinsic": "8794043-0006",
+  "at": "2027-01-02T08:54:50Z",
+  "block_hash": "0xcaafbeab851e1d260b57ab814008c202aaf4b27dda1859d33236ac1c91336fa1",
+  "extrinsic": "8794653-0006",
   "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
   "nights": [
    "2026-12-23",
@@ -872,7 +872,13 @@
    ],
    "night": "2027-01-02",
    "note": "",
-   "on_chain": null,
+   "on_chain": {
+    "at": "2027-01-02T08:55:00+00:00",
+    "block_hash": "0x5c7e19d7709da877be0788c0ed1b2451954f92fda92d95d638ffb6cfe740dc37",
+    "extrinsic": "8794650-0006",
+    "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
+    "ok": true
+   },
    "shown": "five-networks",
    "valid": true,
    "world": true
@@ -1381,9 +1387,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-02T08:54:23Z",
+ "updated_at": "2027-01-02T08:56:10Z",
  "validators": {
-  "block": 8794646,
+  "block": 8794655,
   "rows": [
    {
     "copied_from": null,
@@ -1392,11 +1398,11 @@
      "name": "Our nightly job",
      "ours": true
     },
-    "night": "2027-01-01",
-    "stake": 0.9656347951525801,
+    "night": "2027-01-02",
+    "stake": 0.9656347967572144,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2027-01-02T06:53:36Z",
+    "voted_at": "2027-01-02T08:55:36Z",
     "work": "this record"
    },
    {
@@ -1408,7 +1414,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2027-01-02",
-    "stake": 0.017024493202260307,
+    "stake": 0.0170244924073259,
     "trust": 1.0,
     "uid": 4,
     "voted_at": "2027-01-02T07:55:48Z",
@@ -1423,7 +1429,7 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
     "night": "2027-01-01",
-    "stake": 0.017021303656320583,
+    "stake": 0.01702130286153511,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2027-01-02T07:23:36Z",
