@@ -42,7 +42,7 @@
     "code": "41044",
     "far": 46,
     "i": null,
-    "last": 1798876800,
+    "last": 1798891200,
     "name": "330 sea miles NE St Martin Is",
     "night": "2027-01-02",
     "since": "2026-12-18",
@@ -50,9 +50,9 @@
    },
    {
     "code": "41y10",
-    "far": 3407,
+    "far": 3405,
     "i": 1,
-    "last": 1798876800,
+    "last": 1798891200,
     "name": "Adrift hull from 41010",
     "night": "2027-01-02",
     "since": "2025-07-06",
@@ -60,9 +60,9 @@
    },
    {
     "code": "42057",
-    "far": 277,
+    "far": 279,
     "i": 2,
-    "last": 1798876800,
+    "last": 1798891200,
     "name": "195 sea miles WSW of Negril, Jamaica",
     "night": "2027-01-02",
     "since": "2026-12-12",
@@ -611,8 +611,10 @@
    "hotkey": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA",
    "key": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459",
    "label": {
-    "about": "one-button miner",
-    "name": "saatci-1"
+    "about": "a miner from outside, out of a group of developers that the founder is in. The file is their own",
+    "cheat": false,
+    "name": "saatci-1",
+    "ours": false
    },
    "locked_at": 1798793808.0,
    "note": "",
@@ -1387,9 +1389,9 @@
   "returned": 3,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-02T08:56:10Z",
+ "updated_at": "2027-01-02T12:51:19Z",
  "validators": {
-  "block": 8794655,
+  "block": 8795830,
   "rows": [
    {
     "copied_from": null,
@@ -1399,7 +1401,7 @@
      "ours": true
     },
     "night": "2027-01-02",
-    "stake": 0.9656347967572144,
+    "stake": 0.9656869588358734,
     "trust": 1.0,
     "uid": 0,
     "voted_at": "2027-01-02T08:55:36Z",
@@ -1414,10 +1416,10 @@
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/third"
     },
     "night": "2027-01-02",
-    "stake": 0.0170244924073259,
+    "stake": 0.016999892764480478,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-02T07:55:48Z",
+    "voted_at": "2027-01-02T09:51:36Z",
     "work": "own record"
    },
    {
@@ -1428,12 +1430,27 @@
      "ours": true,
      "record": "https://raw.githubusercontent.com/furkan3152/last-ping-record/second"
     },
-    "night": "2027-01-01",
-    "stake": 0.01702130286153511,
+    "night": "2027-01-02",
+    "stake": 0.01699670782431325,
     "trust": 1.0,
     "uid": 3,
-    "voted_at": "2027-01-02T07:23:36Z",
+    "voted_at": "2027-01-02T09:26:00Z",
     "work": "this record"
+   },
+   {
+    "copied_from": null,
+    "hotkey": "5H3HZbVQTxbHqb8BWHev6yFdLg4rKpb9iwps1F4SeAzg6gB6",
+    "label": {
+     "about": "a validator from outside. The same person mines here as saatci-1",
+     "name": "saatci-1",
+     "ours": false
+    },
+    "night": "2027-01-02",
+    "stake": 0.00031644057533289116,
+    "trust": 1.0,
+    "uid": 19,
+    "voted_at": "2027-01-02T10:03:00Z",
+    "work": "unknown"
    }
   ]
  },
