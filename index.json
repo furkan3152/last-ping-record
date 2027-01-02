@@ -558,6 +558,48 @@
    "status": "waiting",
    "url": "https://raw.githubusercontent.com/furkan3152/last-ping/main/examples/cheats/average.onnx",
    "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8787459,
+   "days": [],
+   "hotkey": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA",
+   "key": "5GP4vDxjSF9GqSD6qUDV5qLW42Gjrg2iCEhStXfpLfWf92LA-8787459",
+   "label": {
+    "about": "one-button miner",
+    "name": "saatci-1"
+   },
+   "locked_at": 1798793808.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "a839d96b0a344d096fd45e873e0b48fd634e325c71359009b5c3c17e331bbbac",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://box.lastping.org/f/saatci-1/8357df8f2d4071fa.onnx",
+   "why": ""
+  },
+  {
+   "against": null,
+   "asks": null,
+   "base": false,
+   "block": 8789259,
+   "days": [],
+   "hotkey": "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq",
+   "key": "5DJKF2dvFpXkHk9viKYrGfWbhX27Bd2G9imnYhMAEBmxHpsq-8789259",
+   "label": {
+    "about": "one-button miner",
+    "name": "miner-xhpsq"
+   },
+   "locked_at": 1798815408.0,
+   "note": "",
+   "ratio": null,
+   "sha256": "6aff7c77b6623a3053ed0c5dbc16ca17210c6b63ca5d8a6f16f3b3dc56a46802",
+   "share": 0.0,
+   "status": "waiting",
+   "url": "https://box.lastping.org/f/miner-xhpsq/441e4cb6cda4ccce.onnx",
+   "why": ""
   }
  ],
  "netuid": 775,
@@ -1253,30 +1295,30 @@
   "returned": 0,
   "since": "2026-12-23"
  },
- "updated_at": "2027-01-01T19:25:57Z",
+ "updated_at": "2027-01-02T01:21:24Z",
  "validators": {
-  "block": 8790604,
+  "block": 8792381,
   "rows": [
    {
     "copied_from": null,
     "hotkey": "5Enm39fxNTwgeVoHd2ezX74V629dHwmgZ9foh6J9ezADD3xi",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.9654626210986718,
+    "stake": 0.9656584215807631,
     "trust": 1.0,
     "uid": 0,
-    "voted_at": "2027-01-01T18:55:48Z",
+    "voted_at": "2027-01-02T00:51:48Z",
     "work": "this record"
    },
    {
     "copied_from": null,
     "hotkey": "5FgrKqXAeJjWwNQ2i3cQLMt97toRoNStVeNwB2YzzDDiXs32",
     "label": {},
-    "night": "2026-12-31",
-    "stake": 0.01727030725084628,
+    "night": "2027-01-01",
+    "stake": 0.01717239783764036,
     "trust": 1.0,
     "uid": 4,
-    "voted_at": "2027-01-01T13:53:36Z",
+    "voted_at": "2027-01-01T19:55:00Z",
     "work": "unknown"
    },
    {
@@ -1284,7 +1326,7 @@
     "hotkey": "5DZkoyYSCqpUeZvQC1Q8k5aiKVwy5ntEBy4bzt9ZwczpN7ik",
     "label": {},
     "night": "2027-01-01",
-    "stake": 0.017267071650481903,
+    "stake": 0.01716918058159652,
     "trust": 1.0,
     "uid": 3,
     "voted_at": "2027-01-01T19:25:24Z",
