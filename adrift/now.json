@@ -1,9 +1,9 @@
 [
  {
   "code": "21413",
-  "far": 679,
+  "far": 704,
   "i": 0,
-  "last": 1798765200,
+  "last": 1798851600,
   "name": "700 sea miles ESE of Tokyo, JP",
   "night": "2027-01-01",
   "since": "2026-09-06",
@@ -11,19 +11,19 @@
  },
  {
   "code": "41044",
-  "far": 47,
+  "far": 46,
   "i": 1,
-  "last": 1798848000,
+  "last": 1798869600,
   "name": "330 sea miles NE St Martin Is",
   "night": "2027-01-01",
   "since": "2026-12-18",
-  "why": null
+  "why": "stranded"
  },
  {
   "code": "41y10",
-  "far": 3411,
+  "far": 3407,
   "i": 2,
-  "last": 1798848000,
+  "last": 1798869600,
   "name": "Adrift hull from 41010",
   "night": "2027-01-01",
   "since": "2025-07-06",
@@ -33,7 +33,7 @@
   "code": "42057",
   "far": 277,
   "i": 3,
-  "last": 1798848000,
+  "last": 1798869600,
   "name": "195 sea miles WSW of Negril, Jamaica",
   "night": "2027-01-01",
   "since": "2026-12-12",
